@@ -1,0 +1,6743 @@
+{
+  "sources": [
+    {
+      "id": "x23",
+      "title": "BaseballCardPedia · 2023 Topps Chrome Baseball",
+      "kind": "database",
+      "url": "https://baseballcardpedia.com/index.php/2023_Topps_Chrome"
+    },
+    {
+      "id": "x24",
+      "title": "Checklist Insider · 2024 Topps Chrome Baseball",
+      "kind": "publication",
+      "url": "https://www.checklistinsider.com/2024-topps-chrome-baseball"
+    },
+    {
+      "id": "x25",
+      "title": "Checklist Insider · 2025 Topps Chrome Baseball",
+      "kind": "publication",
+      "url": "https://www.checklistinsider.com/2025-topps-chrome-baseball"
+    },
+    {
+      "id": "x26",
+      "title": "Checklist Insider · 2026 Topps Chrome Baseball",
+      "kind": "publication",
+      "url": "https://www.checklistinsider.com/2026-topps-chrome-baseball"
+    },
+    {
+      "id": "y24",
+      "title": "Checklist Insider · 2024 Topps Series 1 Baseball",
+      "kind": "publication",
+      "url": "https://www.checklistinsider.com/2024-topps-series-1-baseball"
+    },
+    {
+      "id": "y25",
+      "title": "Checklist Insider · 2025 Topps Series 1 Baseball",
+      "kind": "publication",
+      "url": "https://www.checklistinsider.com/2025-topps-series-1-baseball"
+    },
+    {
+      "id": "y26",
+      "title": "Checklist Insider · 2026 Topps Series 1 Baseball",
+      "kind": "publication",
+      "url": "https://www.checklistinsider.com/2026-topps-series-1-baseball"
+    },
+    {
+      "id": "z26",
+      "title": "Checklist Insider · 2026 Topps Chrome Update Series Baseball",
+      "kind": "publication",
+      "url": "https://www.checklistinsider.com/2026-topps-chrome-update-series-baseball"
+    },
+    {
+      "id": "sg26",
+      "title": "Topps · 2026 Series 1 Baseball Collector Guide",
+      "kind": "manufacturer",
+      "url": "https://ripped.topps.com/2026-topps-series-1-baseball-collectors-guide/"
+    },
+    {
+      "id": "cg26",
+      "title": "Topps · 2026 Chrome Baseball Collector Guide",
+      "kind": "manufacturer",
+      "url": "https://ripped.topps.com/2026-topps-chrome-baseball-card-collector-guide/"
+    },
+    {
+      "id": "dt",
+      "title": "Topps · 2026 Chrome Baseball Box Comparison",
+      "kind": "manufacturer",
+      "url": "https://ripped.topps.com/2026-topps-chrome-baseball-box-comparison/"
+    },
+    {
+      "id": "v1",
+      "title": "Sports Hobby Box · Topps Chrome Refractor Types: A Visual Identification Guide",
+      "kind": "guide",
+      "url": "https://sportshobbybox.com/collecting-guide/topps-chrome-refractor-types"
+    },
+    {
+      "id": "odds-25",
+      "title": "Topps · 2025 Series 1 Baseball odds, p. 1 (Beckett mirror)",
+      "kind": "manufacturer",
+      "url": "https://beckett-www.s3.amazonaws.com/news/news-content/uploads/2025/02/2025-Topps-Series-1-Baseball-Odds.pdf"
+    },
+    {
+      "id": "b24",
+      "title": "BaseballCardPedia · 2024 Topps",
+      "kind": "database",
+      "url": "https://baseballcardpedia.com/index.php/2024_Topps"
+    },
+    {
+      "id": "b25",
+      "title": "BaseballCardPedia · 2025 Topps",
+      "kind": "database",
+      "url": "https://baseballcardpedia.com/index.php/2025_Topps"
+    },
+    {
+      "id": "b26",
+      "title": "BaseballCardPedia · 2026 Topps",
+      "kind": "database",
+      "url": "https://baseballcardpedia.com/index.php/2026_Topps"
+    },
+    {
+      "id": "hm-update",
+      "title": "Hobby Monitor · 2026 Topps Chrome Update visual guide",
+      "kind": "publication",
+      "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds"
+    },
+    {
+      "id": "bp-update",
+      "title": "BaseballCardPedia · 2026 Topps Chrome Update",
+      "kind": "database",
+      "url": "https://baseballcardpedia.com/index.php/2026_Topps_Chrome_Update"
+    }
+  ],
+  "entries": [
+    {
+      "id": "m-chrome-magenta-refractor",
+      "name": "Magenta Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Refractor",
+      "color": "Magenta",
+      "finish": "Refractor",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Magenta treatment.",
+        "Tilt under a single light to check for a rainbow shift beyond ordinary Chrome gloss."
+      ],
+      "releases": [
+        {
+          "year": 2023,
+          "set": "Topps Chrome Baseball",
+          "serial": 399,
+          "sources": [
+            "x23"
+          ]
+        }
+      ],
+      "sources": [
+        "v1",
+        "x23"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-chrome-magenta-speckle-refractor",
+      "name": "Magenta Speckle Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Speckle Refractor",
+      "color": "Magenta",
+      "finish": "Refractor",
+      "pattern": "Speckle",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Magenta treatment.",
+        "Small flecks interrupt the reflective field."
+      ],
+      "releases": [
+        {
+          "year": 2023,
+          "set": "Topps Chrome Baseball",
+          "serial": 350,
+          "sources": [
+            "x23"
+          ]
+        },
+        {
+          "year": 2024,
+          "set": "Topps Chrome Baseball",
+          "serial": 350,
+          "sources": [
+            "x24"
+          ]
+        }
+      ],
+      "sources": [
+        "x23",
+        "x24"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-chrome-purple-speckle-refractor",
+      "name": "Purple Speckle Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Speckle Refractor",
+      "color": "Purple",
+      "finish": "Refractor",
+      "pattern": "Speckle",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Purple treatment.",
+        "Small flecks interrupt the reflective field."
+      ],
+      "releases": [
+        {
+          "year": 2023,
+          "set": "Topps Chrome Baseball",
+          "serial": 299,
+          "sources": [
+            "x23"
+          ]
+        },
+        {
+          "year": 2024,
+          "set": "Topps Chrome Baseball",
+          "serial": 299,
+          "sources": [
+            "x24"
+          ]
+        }
+      ],
+      "sources": [
+        "x23",
+        "x24"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-chrome-purple-sonar-refractor",
+      "name": "Purple Sonar Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Sonar Refractor",
+      "color": "Purple",
+      "finish": "Refractor",
+      "pattern": "Sonar",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Purple treatment."
+      ],
+      "releases": [
+        {
+          "year": 2023,
+          "set": "Topps Chrome Baseball",
+          "serial": 275,
+          "sources": [
+            "x23"
+          ]
+        },
+        {
+          "year": 2024,
+          "set": "Topps Chrome Baseball",
+          "serial": 275,
+          "sources": [
+            "x24"
+          ]
+        }
+      ],
+      "sources": [
+        "x23",
+        "x24"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-chrome-aqua-refractor",
+      "name": "Aqua Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Refractor",
+      "color": "Aqua",
+      "finish": "Refractor",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Aqua treatment.",
+        "Tilt under a single light to check for a rainbow shift beyond ordinary Chrome gloss."
+      ],
+      "releases": [
+        {
+          "year": 2023,
+          "set": "Topps Chrome Baseball",
+          "serial": 199,
+          "sources": [
+            "x23"
+          ]
+        },
+        {
+          "year": 2024,
+          "set": "Topps Chrome Baseball",
+          "serial": 199,
+          "sources": [
+            "x24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 199,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 199,
+          "sources": [
+            "x26"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 199,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "v1",
+        "x23",
+        "x24",
+        "x25",
+        "x26",
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Aqua Refractor · E. Rodriguez",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-aqua-lava-refractor",
+      "name": "Aqua Lava Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Lava Refractor",
+      "color": "Aqua",
+      "finish": "Refractor",
+      "pattern": "Lava",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Large luminous patches interrupt the background rather than forming a regular grid."
+      ],
+      "releases": [
+        {
+          "year": 2023,
+          "set": "Topps Chrome Baseball",
+          "serial": 199,
+          "sources": [
+            "x23"
+          ]
+        },
+        {
+          "year": 2024,
+          "set": "Topps Chrome Baseball",
+          "serial": 199,
+          "sources": [
+            "x24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 199,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 199,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "x23",
+        "x24",
+        "x25",
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Aqua Lava Refractor · Happ",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-blue-sonar-refractor",
+      "name": "Blue Sonar Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Sonar Refractor",
+      "color": "Blue",
+      "finish": "Refractor",
+      "pattern": "Sonar",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Blue treatment."
+      ],
+      "releases": [
+        {
+          "year": 2023,
+          "set": "Topps Chrome Baseball",
+          "serial": 125,
+          "sources": [
+            "x23"
+          ]
+        },
+        {
+          "year": 2024,
+          "set": "Topps Chrome Baseball",
+          "serial": 125,
+          "sources": [
+            "x24"
+          ]
+        }
+      ],
+      "sources": [
+        "x23",
+        "x24"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-chrome-green-sonar-refractor",
+      "name": "Green Sonar Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Sonar Refractor",
+      "color": "Green",
+      "finish": "Refractor",
+      "pattern": "Sonar",
+      "kind": "parallel",
+      "aliases": [
+        "Green Sonar"
+      ],
+      "cues": [
+        "Green treatment."
+      ],
+      "releases": [
+        {
+          "year": 2023,
+          "set": "Topps Chrome Baseball",
+          "serial": 99,
+          "sources": [
+            "x23"
+          ]
+        },
+        {
+          "year": 2024,
+          "set": "Topps Chrome Baseball",
+          "serial": 99,
+          "sources": [
+            "x24"
+          ]
+        }
+      ],
+      "sources": [
+        "x23",
+        "x24"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-chrome-frozenfractor",
+      "name": "FrozenFractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "FrozenFractor",
+      "color": null,
+      "finish": "Refractor",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [
+        "Sub-Zero FrozenFractor"
+      ],
+      "cues": [
+        "Look for a negative numerator. In 2023 the stamps run from −1/0 to −5/0, not /5."
+      ],
+      "releases": [
+        {
+          "year": 2023,
+          "set": "Topps Chrome Baseball",
+          "serial": null,
+          "sources": [
+            "x23"
+          ]
+        },
+        {
+          "year": 2024,
+          "set": "Topps Chrome Baseball",
+          "serial": null,
+          "sources": [
+            "x24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": null,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": null,
+          "sources": [
+            "x26"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": null,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "x23",
+        "x24",
+        "x25",
+        "x26",
+        "z26",
+        "hm-update"
+      ],
+      "status": "review",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · FrozenFractor · Imai",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-aqua-raywave-refractor",
+      "name": "Aqua RayWave Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "RayWave Refractor",
+      "color": "Aqua",
+      "finish": "Refractor",
+      "pattern": "RayWave",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Look for tall undulating bands of reflected color. Standard Wave has much finer ripples."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Chrome Baseball",
+          "serial": 199,
+          "sources": [
+            "x24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 199,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 199,
+          "sources": [
+            "x26"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 199,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "v1",
+        "x24",
+        "x25",
+        "x26",
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Aqua RayWave Refractor · Klein",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-blue-raywave-refractor",
+      "name": "Blue RayWave Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "RayWave Refractor",
+      "color": "Blue",
+      "finish": "Refractor",
+      "pattern": "RayWave",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Look for tall undulating bands of reflected color. Standard Wave has much finer ripples."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Chrome Baseball",
+          "serial": 150,
+          "sources": [
+            "x24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 150,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 150,
+          "sources": [
+            "x26"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 150,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "v1",
+        "x24",
+        "x25",
+        "x26",
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Blue RayWave Refractor · Watson",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-green-raywave-refractor",
+      "name": "Green RayWave Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "RayWave Refractor",
+      "color": "Green",
+      "finish": "Refractor",
+      "pattern": "RayWave",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Look for tall undulating bands of reflected color. Standard Wave has much finer ripples."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Chrome Baseball",
+          "serial": 99,
+          "sources": [
+            "x24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 99,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 99,
+          "sources": [
+            "x26"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 99,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "v1",
+        "x24",
+        "x25",
+        "x26",
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Green RayWave Refractor · Ritchie",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-gold-raywave-refractor",
+      "name": "Gold RayWave Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "RayWave Refractor",
+      "color": "Gold",
+      "finish": "Refractor",
+      "pattern": "RayWave",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Look for tall undulating bands of reflected color. Standard Wave has much finer ripples."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Chrome Baseball",
+          "serial": 50,
+          "sources": [
+            "x24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 50,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 50,
+          "sources": [
+            "x26"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 50,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "v1",
+        "x24",
+        "x25",
+        "x26",
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Gold RayWave Refractor · Wrobleski",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-big-apple-refractor",
+      "name": "Big Apple Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Big Apple Refractor",
+      "color": null,
+      "finish": "Refractor",
+      "pattern": "Big Apple",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Check for the Big Apple motif and confirm against the set checklist."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Chrome Baseball",
+          "serial": null,
+          "sources": [
+            "x24"
+          ]
+        }
+      ],
+      "sources": [
+        "x24"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-chrome-orange-raywave-refractor",
+      "name": "Orange RayWave Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "RayWave Refractor",
+      "color": "Orange",
+      "finish": "Refractor",
+      "pattern": "RayWave",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Look for tall undulating bands of reflected color. Standard Wave has much finer ripples."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Chrome Baseball",
+          "serial": 25,
+          "sources": [
+            "x24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 25,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 25,
+          "sources": [
+            "x26"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 25,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "v1",
+        "x24",
+        "x25",
+        "x26",
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Orange RayWave Refractor · Messick",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-black-refractor",
+      "name": "Black Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Refractor",
+      "color": "Black",
+      "finish": "Refractor",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Black treatment.",
+        "Tilt under a single light to check for a rainbow shift beyond ordinary Chrome gloss."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Chrome Baseball",
+          "serial": 10,
+          "sources": [
+            "x24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 10,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 10,
+          "sources": [
+            "x26"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 10,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "v1",
+        "x24",
+        "x25",
+        "x26",
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Black Refractor · Trout",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-black-raywave-refractor",
+      "name": "Black RayWave Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "RayWave Refractor",
+      "color": "Black",
+      "finish": "Refractor",
+      "pattern": "RayWave",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Look for tall undulating bands of reflected color. Standard Wave has much finer ripples."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Chrome Baseball",
+          "serial": 10,
+          "sources": [
+            "x24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 10,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 10,
+          "sources": [
+            "x26"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 10,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "v1",
+        "x24",
+        "x25",
+        "x26",
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Black RayWave Refractor · Ponce",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-red-raywave-refractor",
+      "name": "Red RayWave Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "RayWave Refractor",
+      "color": "Red",
+      "finish": "Refractor",
+      "pattern": "RayWave",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Red treatment.",
+        "Trace the ripples across several areas of the card. Compare with the RayWave specimen rather than relying on color alone."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Chrome Baseball",
+          "serial": 5,
+          "sources": [
+            "x24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 5,
+          "sources": [
+            "x25"
+          ]
+        }
+      ],
+      "sources": [
+        "v1",
+        "x24",
+        "x25"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-chrome-printing-plates",
+      "name": "Printing Plates",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Printing Plates",
+      "color": null,
+      "finish": null,
+      "pattern": null,
+      "kind": "other",
+      "aliases": [],
+      "cues": [
+        "Production plate; do not classify as an ordinary color parallel."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Chrome Baseball",
+          "serial": 1,
+          "sources": [
+            "x24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 1,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 1,
+          "sources": [
+            "x26"
+          ]
+        }
+      ],
+      "sources": [
+        "x24",
+        "x25",
+        "x26"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-chrome-topps-refractor",
+      "name": "Topps Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Topps Refractor",
+      "color": null,
+      "finish": "Refractor",
+      "pattern": "Topps",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Check for the Topps motif and confirm against the set checklist."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": null,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": null,
+          "sources": [
+            "x26"
+          ]
+        }
+      ],
+      "sources": [
+        "x25",
+        "x26"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-chrome-geometric-refractor",
+      "name": "Geometric Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Geometric Refractor",
+      "color": null,
+      "finish": "Refractor",
+      "pattern": "Geometric",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Look for angular shapes across the reflective area."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": null,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": null,
+          "sources": [
+            "x26",
+            "dt"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": null,
+          "sources": [
+            "z26"
+          ]
+        }
+      ],
+      "sources": [
+        "x25",
+        "x26",
+        "dt",
+        "z26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-chrome-teal-refractor",
+      "name": "Teal Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Refractor",
+      "color": "Teal",
+      "finish": "Refractor",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Teal treatment.",
+        "Tilt under a single light to check for a rainbow shift beyond ordinary Chrome gloss."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 299,
+          "sources": [
+            "x25"
+          ]
+        }
+      ],
+      "sources": [
+        "v1",
+        "x25"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-chrome-purple-raywave-refractor",
+      "name": "Purple RayWave Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "RayWave Refractor",
+      "color": "Purple",
+      "finish": "Refractor",
+      "pattern": "RayWave",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Look for tall undulating bands of reflected color. Standard Wave has much finer ripples."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 250,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 75,
+          "sources": [
+            "x26"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 75,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "v1",
+        "x25",
+        "x26",
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Purple RayWave Refractor · Rutschman",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-blue-lava-refractor",
+      "name": "Blue Lava Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Lava Refractor",
+      "color": "Blue",
+      "finish": "Refractor",
+      "pattern": "Lava",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Large luminous patches interrupt the background rather than forming a regular grid."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 150,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 150,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "x25",
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Blue Lava Refractor · Prielipp",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-green-geometric-refractor",
+      "name": "Green Geometric Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Geometric Refractor",
+      "color": "Green",
+      "finish": "Refractor",
+      "pattern": "Geometric",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Green treatment.",
+        "Look for angular shapes across the reflective area."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 99,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 99,
+          "sources": [
+            "x26"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 99,
+          "sources": [
+            "z26"
+          ]
+        }
+      ],
+      "sources": [
+        "x25",
+        "x26",
+        "z26"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-chrome-green-lava-refractor",
+      "name": "Green Lava Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Lava Refractor",
+      "color": "Green",
+      "finish": "Refractor",
+      "pattern": "Lava",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Large luminous patches interrupt the background rather than forming a regular grid."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 99,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 99,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "x25",
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Green Lava Refractor · Benge",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-gold-geometric-refractor",
+      "name": "Gold Geometric Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Geometric Refractor",
+      "color": "Gold",
+      "finish": "Refractor",
+      "pattern": "Geometric",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Check each cell for pyramid-like facets, unlike the alternating flat squares on X-Fractors."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 50,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 50,
+          "sources": [
+            "x26"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 50,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "x25",
+        "x26",
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Gold Geometric Refractor · Murakami",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-gold-lava-refractor",
+      "name": "Gold Lava Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Lava Refractor",
+      "color": "Gold",
+      "finish": "Refractor",
+      "pattern": "Lava",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Large luminous patches interrupt the background rather than forming a regular grid."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 50,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 50,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "x25",
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Gold Lava Refractor · J.Rodriguez",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-orange-geometric-refractor",
+      "name": "Orange Geometric Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Geometric Refractor",
+      "color": "Orange",
+      "finish": "Refractor",
+      "pattern": "Geometric",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Orange treatment.",
+        "Look for angular shapes across the reflective area."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 25,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 25,
+          "sources": [
+            "x26"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 25,
+          "sources": [
+            "z26"
+          ]
+        }
+      ],
+      "sources": [
+        "x25",
+        "x26",
+        "z26"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-chrome-orange-lava-refractor",
+      "name": "Orange Lava Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Lava Refractor",
+      "color": "Orange",
+      "finish": "Refractor",
+      "pattern": "Lava",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Orange treatment."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 25,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 25,
+          "sources": [
+            "z26"
+          ]
+        }
+      ],
+      "sources": [
+        "x25",
+        "z26"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-chrome-black-geometric-refractor",
+      "name": "Black Geometric Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Geometric Refractor",
+      "color": "Black",
+      "finish": "Refractor",
+      "pattern": "Geometric",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Check each cell for pyramid-like facets, unlike the alternating flat squares on X-Fractors."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 10,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 10,
+          "sources": [
+            "x26"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 10,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "x25",
+        "x26",
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Black Geometric Refractor · Lee",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-black-lava-refractor",
+      "name": "Black Lava Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Lava Refractor",
+      "color": "Black",
+      "finish": "Refractor",
+      "pattern": "Lava",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Black treatment."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 10,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 10,
+          "sources": [
+            "z26"
+          ]
+        }
+      ],
+      "sources": [
+        "x25",
+        "z26"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-chrome-black-wave-refractor",
+      "name": "Black Wave Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Wave Refractor",
+      "color": "Black",
+      "finish": "Refractor",
+      "pattern": "Wave",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Look for closely spaced ripples rather than the broad bands on RayWave."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 10,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 10,
+          "sources": [
+            "x26",
+            "dt"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 10,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "v1",
+        "x25",
+        "x26",
+        "dt",
+        "z26",
+        "hm-update"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Black Wave Refractor · Tong",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-red-geometric-refractor",
+      "name": "Red Geometric Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Geometric Refractor",
+      "color": "Red",
+      "finish": "Refractor",
+      "pattern": "Geometric",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Red treatment.",
+        "Look for angular shapes across the reflective area."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 5,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 5,
+          "sources": [
+            "x26"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 5,
+          "sources": [
+            "z26"
+          ]
+        }
+      ],
+      "sources": [
+        "x25",
+        "x26",
+        "z26"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-chrome-red-lava-refractor",
+      "name": "Red Lava Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Lava Refractor",
+      "color": "Red",
+      "finish": "Refractor",
+      "pattern": "Lava",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Large luminous patches interrupt the background rather than forming a regular grid."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 5,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 5,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "x25",
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Red Lava Refractor · Duran",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-murakami-variation",
+      "name": "Murakami Variation",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Murakami Variation",
+      "color": null,
+      "finish": null,
+      "pattern": null,
+      "kind": "variation",
+      "aliases": [],
+      "cues": [
+        "Check the Murakami variation checklist and /3 stamp; this is not the player name field."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": 3,
+          "sources": [
+            "x25"
+          ]
+        }
+      ],
+      "sources": [
+        "x25"
+      ],
+      "status": "review",
+      "images": [],
+      "examples": [],
+      "variationType": null
+    },
+    {
+      "id": "m-chrome-75th-anniversary-refractor",
+      "name": "75th Anniversary Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "75th Anniversary Refractor",
+      "color": null,
+      "finish": "Refractor",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Confirm the anniversary design; /75 alone also matches the 2026 Purple Refractor."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 75,
+          "sources": [
+            "x26"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 75,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "x26",
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · 75th Anniversary Refractor · Rice",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-white-refractor",
+      "name": "White Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Refractor",
+      "color": "White",
+      "finish": "Refractor",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "White treatment.",
+        "Tilt under a single light to check for a rainbow shift beyond ordinary Chrome gloss."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 30,
+          "sources": [
+            "x26"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 30,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "v1",
+        "x26",
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · White Refractor · Ritchie",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-wave-refractor",
+      "name": "Wave Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Wave Refractor",
+      "color": null,
+      "finish": "Refractor",
+      "pattern": "Wave",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Look for closely spaced ripples rather than the broad bands on RayWave."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": null,
+          "sources": [
+            "x26",
+            "dt"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": null,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "v1",
+        "x26",
+        "dt",
+        "z26",
+        "hm-update"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Wave Refractor · Wood",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-purple-wave-refractor",
+      "name": "Purple Wave Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Wave Refractor",
+      "color": "Purple",
+      "finish": "Refractor",
+      "pattern": "Wave",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Look for closely spaced ripples rather than the broad bands on RayWave."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 75,
+          "sources": [
+            "x26",
+            "dt"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 75,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "v1",
+        "x26",
+        "dt",
+        "z26",
+        "hm-update"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Purple Wave Refractor · Carter",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-purple-geometric-refractor",
+      "name": "Purple Geometric Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Geometric Refractor",
+      "color": "Purple",
+      "finish": "Refractor",
+      "pattern": "Geometric",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Check each cell for pyramid-like facets, unlike the alternating flat squares on X-Fractors."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 75,
+          "sources": [
+            "x26"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 75,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "x26",
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Purple Geometric Refractor · Sanchez",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-tie-dye-geometric-refractor",
+      "name": "Tie-Dye Geometric Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Tie-Dye Geometric Refractor",
+      "color": null,
+      "finish": "Refractor",
+      "pattern": "Tie-Dye Geometric",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Check for the Tie-Dye Geometric motif and confirm against the set checklist."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 2,
+          "sources": [
+            "x26",
+            "dt"
+          ]
+        }
+      ],
+      "sources": [
+        "x26",
+        "dt"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-chrome-red-white-and-blue-refractor",
+      "name": "Red, White and Blue Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Refractor",
+      "color": "Red, White and Blue",
+      "finish": "Refractor",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [
+        "Red/White/Blue Refractor",
+        "Red, White & Blue Refractor"
+      ],
+      "cues": [
+        "Red, White and Blue treatment.",
+        "Tilt under a single light to check for a rainbow shift beyond ordinary Chrome gloss."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": null,
+          "sources": [
+            "x26",
+            "dt"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": null,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "v1",
+        "x26",
+        "dt",
+        "z26",
+        "hm-update"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Red, White and Blue Refractor · Altuve",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-baseball-seams-refractor",
+      "name": "Baseball Seams Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Baseball Seams Refractor",
+      "color": null,
+      "finish": "Refractor",
+      "pattern": "Baseball Seams",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Look for baseball stitching in the reflective design."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": null,
+          "sources": [
+            "x26",
+            "dt"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": null,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "x26",
+        "dt",
+        "z26",
+        "hm-update"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Baseball Seams Refractor · Kurtz",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-aqua-x-fractor",
+      "name": "Aqua X-Fractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "X-Fractor",
+      "color": "Aqua",
+      "finish": "Refractor",
+      "pattern": "Checkerboard",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Aqua treatment.",
+        "A grid of alternating reflective squares breaks up the background."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 199,
+          "sources": [
+            "x26",
+            "dt"
+          ]
+        }
+      ],
+      "sources": [
+        "v1",
+        "x26",
+        "dt"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-chrome-blue-x-fractor",
+      "name": "Blue X-Fractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "X-Fractor",
+      "color": "Blue",
+      "finish": "Refractor",
+      "pattern": "Checkerboard",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Blue treatment.",
+        "A grid of alternating reflective squares breaks up the background."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 150,
+          "sources": [
+            "x26",
+            "dt"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 150,
+          "sources": [
+            "z26",
+            "hm-update",
+            "bp-update"
+          ],
+          "scopeNote": "Subset disputed: some lists group these with Lightboard Logo instead of the full base set. Check the specific card."
+        }
+      ],
+      "sources": [
+        "v1",
+        "x26",
+        "dt",
+        "z26",
+        "hm-update",
+        "bp-update"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Blue X-Fractor · Skubal",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-green-x-fractor",
+      "name": "Green X-Fractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "X-Fractor",
+      "color": "Green",
+      "finish": "Refractor",
+      "pattern": "Checkerboard",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Green treatment.",
+        "A grid of alternating reflective squares breaks up the background."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 99,
+          "sources": [
+            "x26",
+            "dt"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 99,
+          "sources": [
+            "z26",
+            "hm-update",
+            "bp-update"
+          ],
+          "scopeNote": "Subset disputed: some lists group these with Lightboard Logo instead of the full base set. Check the specific card."
+        }
+      ],
+      "sources": [
+        "v1",
+        "x26",
+        "dt",
+        "z26",
+        "hm-update",
+        "bp-update"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Green X-Fractor · Jensen",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-purple-x-fractor",
+      "name": "Purple X-Fractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "X-Fractor",
+      "color": "Purple",
+      "finish": "Refractor",
+      "pattern": "Checkerboard",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Purple treatment.",
+        "A grid of alternating reflective squares breaks up the background."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 75,
+          "sources": [
+            "x26",
+            "dt"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 75,
+          "sources": [
+            "z26",
+            "hm-update",
+            "bp-update"
+          ],
+          "scopeNote": "Subset disputed: some lists group these with Lightboard Logo instead of the full base set. Check the specific card."
+        }
+      ],
+      "sources": [
+        "v1",
+        "x26",
+        "dt",
+        "z26",
+        "hm-update",
+        "bp-update"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Purple X-Fractor · Peters",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-gold-x-fractor",
+      "name": "Gold X-Fractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "X-Fractor",
+      "color": "Gold",
+      "finish": "Refractor",
+      "pattern": "Checkerboard",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Gold treatment.",
+        "A grid of alternating reflective squares breaks up the background."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 50,
+          "sources": [
+            "x26",
+            "dt"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 50,
+          "sources": [
+            "z26",
+            "hm-update",
+            "bp-update"
+          ],
+          "scopeNote": "Subset disputed: some lists group these with Lightboard Logo instead of the full base set. Check the specific card."
+        }
+      ],
+      "sources": [
+        "v1",
+        "x26",
+        "dt",
+        "z26",
+        "hm-update",
+        "bp-update"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Gold X-Fractor · Misiorowski",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-orange-x-fractor",
+      "name": "Orange X-Fractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "X-Fractor",
+      "color": "Orange",
+      "finish": "Refractor",
+      "pattern": "Checkerboard",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Orange treatment.",
+        "A grid of alternating reflective squares breaks up the background."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 25,
+          "sources": [
+            "x26",
+            "dt"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 25,
+          "sources": [
+            "z26",
+            "hm-update",
+            "bp-update"
+          ],
+          "scopeNote": "Subset disputed: some lists group these with Lightboard Logo instead of the full base set. Check the specific card."
+        }
+      ],
+      "sources": [
+        "v1",
+        "x26",
+        "dt",
+        "z26",
+        "hm-update",
+        "bp-update"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Orange X-Fractor · Johnston",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-black-x-fractor",
+      "name": "Black X-Fractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "X-Fractor",
+      "color": "Black",
+      "finish": "Refractor",
+      "pattern": "Checkerboard",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Black treatment.",
+        "A grid of alternating reflective squares breaks up the background."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": 10,
+          "sources": [
+            "x26",
+            "dt"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 10,
+          "sources": [
+            "z26",
+            "hm-update",
+            "bp-update"
+          ],
+          "scopeNote": "Subset disputed: some lists group these with Lightboard Logo instead of the full base set. Check the specific card."
+        }
+      ],
+      "sources": [
+        "v1",
+        "x26",
+        "dt",
+        "z26",
+        "hm-update",
+        "bp-update"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Black X-Fractor · Burger",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-blue-topps-refractor",
+      "name": "Blue Topps Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Topps Refractor",
+      "color": "Blue",
+      "finish": "Refractor",
+      "pattern": "Topps",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Blue treatment."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": null,
+          "sources": [
+            "x26"
+          ]
+        }
+      ],
+      "sources": [
+        "x26"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-chrome-yellow-refractor",
+      "name": "Yellow Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Refractor",
+      "color": "Yellow",
+      "finish": "Refractor",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Yellow treatment.",
+        "Tilt under a single light to check for a rainbow shift beyond ordinary Chrome gloss."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 275,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "v1",
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Yellow Refractor · Rumfield",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-purple-lava-refractor",
+      "name": "Purple Lava Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Lava Refractor",
+      "color": "Purple",
+      "finish": "Refractor",
+      "pattern": "Lava",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Purple treatment."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 75,
+          "sources": [
+            "z26"
+          ]
+        }
+      ],
+      "sources": [
+        "z26"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-chrome-molten-mercury-refractor",
+      "name": "Molten Mercury Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Molten Mercury Refractor",
+      "color": null,
+      "finish": "Refractor",
+      "pattern": "Molten Mercury",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Check for the Molten Mercury motif and confirm against the set checklist."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 13,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Molten Mercury Refractor · Ohtani",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-aqua-wave-refractor",
+      "name": "Aqua Wave Refractor",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Wave Refractor",
+      "color": "Aqua",
+      "finish": "Refractor",
+      "pattern": "Wave",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Look for closely spaced ripples rather than the broad bands on RayWave."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": 199,
+          "sources": [
+            "z26",
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "v1",
+        "z26",
+        "hm-update"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Aqua Wave Refractor · Jung",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-lightboard-logo-variations",
+      "name": "Lightboard Logo Variations",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Lightboard Logo Variations",
+      "color": null,
+      "finish": null,
+      "pattern": null,
+      "kind": "variation",
+      "aliases": [],
+      "cues": [
+        "Look for a lit team emblem behind the player."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Chrome Baseball",
+          "serial": null,
+          "sources": [
+            "x24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": null,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": null,
+          "sources": [
+            "x26",
+            "cg26"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": null,
+          "sources": [
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "x24",
+        "x25",
+        "x26",
+        "cg26",
+        "hm-update"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Lightboard Logo Variations · Valenzuela",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ],
+      "variationType": "logo"
+    },
+    {
+      "id": "m-chrome-base-card-image-variations",
+      "name": "Base Card Image Variations",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Base Card Image Variations",
+      "color": null,
+      "finish": null,
+      "pattern": null,
+      "kind": "variation",
+      "aliases": [],
+      "cues": [
+        "Compare the player photograph with the standard card of the same number."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Chrome Baseball",
+          "serial": null,
+          "sources": [
+            "x24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Chrome Baseball",
+          "serial": null,
+          "sources": [
+            "x25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": null,
+          "sources": [
+            "x26",
+            "cg26"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Update Series Baseball",
+          "serial": null,
+          "sources": [
+            "hm-update"
+          ]
+        }
+      ],
+      "sources": [
+        "x24",
+        "x25",
+        "x26",
+        "cg26",
+        "hm-update"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": [
+        {
+          "label": "2026 Chrome Update · Base Card Image Variations · Murakami",
+          "url": "https://www.hobbymonitor.com/insights/2026-topps-chrome-update-baseball-parallels-and-variations-how-to-spot-every-one-with-odds",
+          "source": "hm-update"
+        }
+      ],
+      "variationType": "image"
+    },
+    {
+      "id": "m-chrome-award-winners-base-variations",
+      "name": "Award Winners Base Variations",
+      "manufacturer": "Topps",
+      "product": "Topps Chrome",
+      "family": "Award Winners Base Variations",
+      "color": null,
+      "finish": null,
+      "pattern": null,
+      "kind": "variation",
+      "aliases": [],
+      "cues": [
+        "The award design changes, but the base card number stays the same."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Chrome Baseball",
+          "serial": 23,
+          "sources": [
+            "x24"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Chrome Baseball",
+          "serial": null,
+          "sources": [
+            "x26",
+            "cg26"
+          ]
+        }
+      ],
+      "sources": [
+        "x24",
+        "x26",
+        "cg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": [],
+      "variationType": "design"
+    },
+    {
+      "id": "m-flagship-aqua",
+      "name": "Aqua",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Color",
+      "color": "Aqua",
+      "finish": null,
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Aqua treatment."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y24"
+          ]
+        }
+      ],
+      "sources": [
+        "y24"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-first-card",
+      "name": "First Card",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "First Card",
+      "color": null,
+      "finish": null,
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Check for a 1/1 on the back. Some 2024 Series 1 examples lack the front First Card stamp."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": 1,
+          "sources": [
+            "y24",
+            "b24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 1,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 1,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y24",
+        "b24",
+        "y25",
+        "odds-25",
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-gold-foil",
+      "name": "Gold Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Foil",
+      "color": "Gold",
+      "finish": "Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Gold treatment."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y24"
+          ]
+        }
+      ],
+      "sources": [
+        "y24"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-rainbow-foil",
+      "name": "Rainbow Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Rainbow Foil",
+      "color": null,
+      "finish": "Rainbow Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [
+        "Rainbow Foilboard"
+      ],
+      "cues": [
+        "Watch for a spectrum under angled light; verify the release and box format before ruling out Holo Foil."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y24",
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-royal-blue",
+      "name": "Royal Blue",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Color",
+      "color": "Royal Blue",
+      "finish": null,
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Royal Blue treatment."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y24"
+          ]
+        }
+      ],
+      "sources": [
+        "y24"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-silver-crackle-foil",
+      "name": "Silver Crackle Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Crackle Foil",
+      "color": "Silver",
+      "finish": "Crackle Foil",
+      "pattern": "Crackle Foil",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Silver treatment."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y24"
+          ]
+        }
+      ],
+      "sources": [
+        "y24"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-yellow",
+      "name": "Yellow",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Color",
+      "color": "Yellow",
+      "finish": null,
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Yellow treatment."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y24"
+          ]
+        }
+      ],
+      "sources": [
+        "y24"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-yellow-foil",
+      "name": "Yellow Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Foil",
+      "color": "Yellow",
+      "finish": "Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Yellow treatment."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y24"
+          ]
+        }
+      ],
+      "sources": [
+        "y24"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-gold",
+      "name": "Gold",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Color",
+      "color": "Gold",
+      "finish": null,
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [
+        "Gold Parallel",
+        "Gold Border"
+      ],
+      "cues": [
+        "Gold treatment."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": 2024,
+          "sources": [
+            "y24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 2025,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 2026,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y24",
+        "y25",
+        "odds-25",
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-blue-holo-foilboard",
+      "name": "Blue Holo Foilboard",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holo Foilboard",
+      "color": "Blue",
+      "finish": "Holo Foilboard",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [
+        "Blue Holofoil"
+      ],
+      "cues": [
+        "Blue treatment."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": 999,
+          "sources": [
+            "y24",
+            "b24"
+          ]
+        }
+      ],
+      "sources": [
+        "y24",
+        "b24"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-purple-holo-foilboard",
+      "name": "Purple Holo Foilboard",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holo Foilboard",
+      "color": "Purple",
+      "finish": "Holo Foilboard",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [
+        "Purple Holofoil"
+      ],
+      "cues": [
+        "Purple treatment."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": 799,
+          "sources": [
+            "y24",
+            "b24"
+          ]
+        }
+      ],
+      "sources": [
+        "y24",
+        "b24"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-green-crackle-foil",
+      "name": "Green Crackle Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Crackle Foil",
+      "color": "Green",
+      "finish": "Crackle Foil",
+      "pattern": "Crackle Foil",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Green treatment."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": 499,
+          "sources": [
+            "y24"
+          ]
+        }
+      ],
+      "sources": [
+        "y24"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-orange-crackle-foil",
+      "name": "Orange Crackle Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Crackle Foil",
+      "color": "Orange",
+      "finish": "Crackle Foil",
+      "pattern": "Crackle Foil",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Orange treatment."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": 299,
+          "sources": [
+            "y24"
+          ]
+        }
+      ],
+      "sources": [
+        "y24"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-red-crackle-foil",
+      "name": "Red Crackle Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Crackle Foil",
+      "color": "Red",
+      "finish": "Crackle Foil",
+      "pattern": "Crackle Foil",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Red treatment."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": 199,
+          "sources": [
+            "y24"
+          ]
+        }
+      ],
+      "sources": [
+        "y24"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-black",
+      "name": "Black",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Color",
+      "color": "Black",
+      "finish": null,
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Black treatment."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": 73,
+          "sources": [
+            "y24"
+          ]
+        }
+      ],
+      "sources": [
+        "y24"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-yellow-crackle-foil",
+      "name": "Yellow Crackle Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Crackle Foil",
+      "color": "Yellow",
+      "finish": "Crackle Foil",
+      "pattern": "Crackle Foil",
+      "kind": "parallel",
+      "aliases": [
+        "Yellow Crackle"
+      ],
+      "cues": [
+        "Yellow treatment."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": 50,
+          "sources": [
+            "y24",
+            "b24"
+          ]
+        }
+      ],
+      "sources": [
+        "y24",
+        "b24"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-clear-variation",
+      "name": "Clear Variation",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Clear Variation",
+      "color": null,
+      "finish": "Clear",
+      "pattern": null,
+      "kind": "variation",
+      "aliases": [],
+      "cues": [
+        "Check for transparency with light behind the card."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": 10,
+          "sources": [
+            "y24"
+          ]
+        }
+      ],
+      "sources": [
+        "y24"
+      ],
+      "status": "review",
+      "images": [],
+      "examples": [],
+      "variationType": "stock"
+    },
+    {
+      "id": "m-flagship-platinum",
+      "name": "Platinum",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Color",
+      "color": "Platinum",
+      "finish": null,
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Platinum treatment."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": 1,
+          "sources": [
+            "y24"
+          ]
+        }
+      ],
+      "sources": [
+        "y24"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-printing-plates",
+      "name": "Printing Plates",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Printing Plates",
+      "color": null,
+      "finish": null,
+      "pattern": null,
+      "kind": "other",
+      "aliases": [],
+      "cues": [
+        "Production plate; do not classify as an ordinary color parallel."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": 1,
+          "sources": [
+            "y24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 1,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 1,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y24",
+        "y25",
+        "odds-25",
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-topps-foil-pattern",
+      "name": "Topps Foil Pattern",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Topps Foil Pattern",
+      "color": null,
+      "finish": "Topps Foil Pattern",
+      "pattern": "Topps Foil Pattern",
+      "kind": "parallel",
+      "aliases": [
+        "Topps Logo Foil Pattern"
+      ],
+      "cues": [
+        "Check for repeated Topps branding in the foil."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "odds-25",
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-silver-crackle-foilboard",
+      "name": "Silver Crackle Foilboard",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Crackle Foilboard",
+      "color": "Silver",
+      "finish": "Crackle Foilboard",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [
+        "Silver Crackle Foil",
+        "Silver Crackleboard Foil Board"
+      ],
+      "cues": [
+        "Silver treatment."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "odds-25",
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-diamante-foil",
+      "name": "Diamante Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Diamante Foil",
+      "color": null,
+      "finish": "Diamante Foil",
+      "pattern": "Diamante Foil",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Check for the Diamante Foil motif and confirm against the set checklist."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "odds-25",
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-holo-foil",
+      "name": "Holo Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holo Foil",
+      "color": null,
+      "finish": "Holo Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-pink-diamante-foil",
+      "name": "Pink Diamante Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Diamante Foil",
+      "color": "Pink",
+      "finish": "Diamante Foil",
+      "pattern": "Diamante Foil",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Pink treatment."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "odds-25",
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-pink-holo-foil",
+      "name": "Pink Holo Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holo Foil",
+      "color": "Pink",
+      "finish": "Holo Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Pink treatment.",
+        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": [
+        {
+          "url": "https://ripped.topps.com/wp-content/uploads/2026/02/2026_Topps_Series1_Baseball_BaseCard_PinkHoloFoil_JacobYoung_FR-700x980.webp",
+          "label": "Topps · Jacob Young · 2026 Series 1",
+          "source": "sg26"
+        },
+        {
+          "url": "https://ripped.topps.com/wp-content/uploads/2026/02/2026_Topps_Series1_Baseball_BaseCard_PinkHoloFoil_MarceloMayer_FR-700x980.webp",
+          "label": "Topps · Marcelo Mayer · 2026 Series 1",
+          "source": "sg26"
+        }
+      ]
+    },
+    {
+      "id": "m-flagship-aqua-rainbow-foil",
+      "name": "Aqua Rainbow Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Rainbow Foil",
+      "color": "Aqua",
+      "finish": "Rainbow Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Aqua treatment.",
+        "Watch for a spectrum under angled light; verify the release and box format before ruling out Holo Foil."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": [
+        {
+          "url": "https://ripped.topps.com/wp-content/uploads/2026/02/2026_Topps_Series1_Baseball_BaseCard_AquaRainbowFoil_JacobWilson_FR-700x980.webp",
+          "label": "Topps · Jacob Wilson · 2026 Series 1",
+          "source": "sg26"
+        }
+      ]
+    },
+    {
+      "id": "m-flagship-aqua-holo-foil",
+      "name": "Aqua Holo Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holo Foil",
+      "color": "Aqua",
+      "finish": "Holo Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Aqua treatment.",
+        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-confetti",
+      "name": "Confetti",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Confetti",
+      "color": null,
+      "finish": null,
+      "pattern": "Confetti",
+      "kind": "parallel",
+      "aliases": [
+        "Base Confetti"
+      ],
+      "cues": [
+        "Scattered confetti marks distinguish the field."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "y26"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-sandglitter",
+      "name": "Sandglitter",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Sandglitter",
+      "color": null,
+      "finish": null,
+      "pattern": "Sandglitter",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Look for fine glitter rather than a continuous rainbow reflection."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "odds-25",
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": [
+        {
+          "url": "https://ripped.topps.com/wp-content/uploads/2026/02/2026_Topps_Series1_Baseball_BaseCard_Sandglitter_JulioRodriguez_FR-700x980.webp",
+          "label": "Topps · Julio Rodriguez · 2026 Series 1",
+          "source": "sg26"
+        }
+      ]
+    },
+    {
+      "id": "m-flagship-purple-rainbow-foil",
+      "name": "Purple Rainbow Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Rainbow Foil",
+      "color": "Purple",
+      "finish": "Rainbow Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Purple treatment.",
+        "Watch for a spectrum under angled light; verify the release and box format before ruling out Holo Foil."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 250,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 250,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-purple-holo-foil",
+      "name": "Purple Holo Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holo Foil",
+      "color": "Purple",
+      "finish": "Holo Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Purple treatment.",
+        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 250,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 250,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-blue-rainbow-foil",
+      "name": "Blue Rainbow Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Rainbow Foil",
+      "color": "Blue",
+      "finish": "Rainbow Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Blue treatment.",
+        "Watch for a spectrum under angled light; verify the release and box format before ruling out Holo Foil."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 150,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 150,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-blue-holo-foil",
+      "name": "Blue Holo Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holo Foil",
+      "color": "Blue",
+      "finish": "Holo Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Blue treatment.",
+        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 150,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 150,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-green-rainbow-foil",
+      "name": "Green Rainbow Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Rainbow Foil",
+      "color": "Green",
+      "finish": "Rainbow Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Green treatment.",
+        "Watch for a spectrum under angled light; verify the release and box format before ruling out Holo Foil."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 99,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 99,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-green-holo-foil",
+      "name": "Green Holo Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holo Foil",
+      "color": "Green",
+      "finish": "Holo Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Green treatment.",
+        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 99,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 99,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-gold-rainbow-foil",
+      "name": "Gold Rainbow Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Rainbow Foil",
+      "color": "Gold",
+      "finish": "Rainbow Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Gold treatment.",
+        "Watch for a spectrum under angled light; verify the release and box format before ruling out Holo Foil."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 50,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 50,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-gold-holo-foil",
+      "name": "Gold Holo Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holo Foil",
+      "color": "Gold",
+      "finish": "Holo Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Gold treatment.",
+        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 50,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 50,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-gold-diamante-foil",
+      "name": "Gold Diamante Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Diamante Foil",
+      "color": "Gold",
+      "finish": "Diamante Foil",
+      "pattern": "Diamante Foil",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Gold treatment."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 50,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 50,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "odds-25",
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-canvas",
+      "name": "Canvas",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Canvas",
+      "color": null,
+      "finish": "Canvas",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Check for a canvas-like surface; do not identify solely from the /50 stamp."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 50,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 50,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "odds-25",
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-orange-rainbow-foil",
+      "name": "Orange Rainbow Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Rainbow Foil",
+      "color": "Orange",
+      "finish": "Rainbow Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Orange treatment.",
+        "Watch for a spectrum under angled light; verify the release and box format before ruling out Holo Foil."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 25,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 25,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-orange-holo-foil",
+      "name": "Orange Holo Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holo Foil",
+      "color": "Orange",
+      "finish": "Holo Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Orange treatment.",
+        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 25,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 25,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-orange-diamante-foil",
+      "name": "Orange Diamante Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Diamante Foil",
+      "color": "Orange",
+      "finish": "Diamante Foil",
+      "pattern": "Diamante Foil",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Orange treatment."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 25,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 25,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "odds-25",
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-wood",
+      "name": "Wood",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Wood",
+      "color": null,
+      "finish": "Wood",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Look for a wood-grain treatment; confirm the serial stamp."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 25,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 25,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "odds-25",
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-black-rainbow-foil",
+      "name": "Black Rainbow Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Rainbow Foil",
+      "color": "Black",
+      "finish": "Rainbow Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Black treatment.",
+        "Watch for a spectrum under angled light; verify the release and box format before ruling out Holo Foil."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 10,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 10,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-black-holo-foil",
+      "name": "Black Holo Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holo Foil",
+      "color": "Black",
+      "finish": "Holo Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Black treatment.",
+        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 10,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 10,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-black-diamante-foil",
+      "name": "Black Diamante Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Diamante Foil",
+      "color": "Black",
+      "finish": "Diamante Foil",
+      "pattern": "Diamante Foil",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Black treatment."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 10,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 10,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "odds-25",
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-red-rainbow-foil",
+      "name": "Red Rainbow Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Rainbow Foil",
+      "color": "Red",
+      "finish": "Rainbow Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Red treatment.",
+        "Watch for a spectrum under angled light; verify the release and box format before ruling out Holo Foil."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 5,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 5,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-red-holo-foil",
+      "name": "Red Holo Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holo Foil",
+      "color": "Red",
+      "finish": "Holo Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Red treatment.",
+        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 5,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 5,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-red-diamante-foil",
+      "name": "Red Diamante Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Diamante Foil",
+      "color": "Red",
+      "finish": "Diamante Foil",
+      "pattern": "Diamante Foil",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Red treatment."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 5,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 5,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "odds-25",
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-foilfractor",
+      "name": "Foilfractor",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Foilfractor",
+      "color": null,
+      "finish": "Foilfractor",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Look for the one-of-one stamp; compare the foil against other 1/1 designs."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 1,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 1,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "odds-25",
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-platinum-holo-foil",
+      "name": "Platinum Holo Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holo Foil",
+      "color": "Platinum",
+      "finish": "Holo Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Platinum treatment.",
+        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 1,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-true-photo-variation",
+      "name": "True Photo Variation",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "True Photo Variation",
+      "color": null,
+      "finish": null,
+      "pattern": null,
+      "kind": "variation",
+      "aliases": [],
+      "cues": [
+        "Look for an edge-to-edge photograph without the usual player graphics and border."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y24",
+            "b24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y25"
+          ]
+        }
+      ],
+      "sources": [
+        "y24",
+        "b24",
+        "y25"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [],
+      "variationType": "design"
+    },
+    {
+      "id": "m-flagship-team-color-border-variation",
+      "name": "Team Color Border Variation",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Team Color Border Variation",
+      "color": null,
+      "finish": null,
+      "pattern": null,
+      "kind": "variation",
+      "aliases": [
+        "Team Color Logo Border"
+      ],
+      "cues": [
+        "Compare the frame color with the team colors, not just the uniform."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y24",
+            "b24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y25"
+          ]
+        }
+      ],
+      "sources": [
+        "y24",
+        "b24",
+        "y25"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": [],
+      "variationType": "border"
+    },
+    {
+      "id": "m-flagship-golden-mirror-base-image-variation",
+      "name": "Golden Mirror Base Image Variation",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Golden Mirror Base Image Variation",
+      "color": null,
+      "finish": null,
+      "pattern": null,
+      "kind": "variation",
+      "aliases": [
+        "Golden Mirror Image Variation"
+      ],
+      "cues": [
+        "Check the back for gold foil and compare the photography with the base."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y24",
+        "y25",
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": [],
+      "variationType": "image"
+    },
+    {
+      "id": "m-flagship-holiday-eggs",
+      "name": "Holiday Eggs",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holiday Eggs",
+      "color": null,
+      "finish": null,
+      "pattern": "Eggs",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Check for the Eggs motif and confirm against the set checklist."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        }
+      ],
+      "sources": [
+        "y24",
+        "y25",
+        "odds-25"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-holiday-rabbits",
+      "name": "Holiday Rabbits",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holiday Rabbits",
+      "color": null,
+      "finish": null,
+      "pattern": "Rabbits",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Check for the Rabbits motif and confirm against the set checklist."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        }
+      ],
+      "sources": [
+        "y24",
+        "y25",
+        "odds-25"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-holiday-flowers",
+      "name": "Holiday Flowers",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holiday Flowers",
+      "color": null,
+      "finish": null,
+      "pattern": "Flowers",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Check for the Flowers motif and confirm against the set checklist."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": 50,
+          "sources": [
+            "y24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 50,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        }
+      ],
+      "sources": [
+        "y24",
+        "y25",
+        "odds-25"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-holiday-umbrellas",
+      "name": "Holiday Umbrellas",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holiday Umbrellas",
+      "color": null,
+      "finish": null,
+      "pattern": "Umbrellas",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Check for the Umbrellas motif and confirm against the set checklist."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": 10,
+          "sources": [
+            "y24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 10,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        }
+      ],
+      "sources": [
+        "y24",
+        "y25",
+        "odds-25"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-holiday-watering-cans",
+      "name": "Holiday Watering Cans",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holiday Watering Cans",
+      "color": null,
+      "finish": null,
+      "pattern": "Watering Cans",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Check for the Watering Cans motif and confirm against the set checklist."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": 5,
+          "sources": [
+            "y24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 5,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        }
+      ],
+      "sources": [
+        "y24",
+        "y25",
+        "odds-25"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-holiday-birds",
+      "name": "Holiday Birds",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holiday Birds",
+      "color": null,
+      "finish": null,
+      "pattern": "Birds",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Check for the Birds motif and confirm against the set checklist."
+      ],
+      "releases": [
+        {
+          "year": 2024,
+          "set": "Topps Series 1 Baseball",
+          "serial": 1,
+          "sources": [
+            "y24"
+          ]
+        },
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 1,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        }
+      ],
+      "sources": [
+        "y24",
+        "y25",
+        "odds-25"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-spring-training",
+      "name": "Spring Training",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Spring Training",
+      "color": null,
+      "finish": null,
+      "pattern": "Spring Training",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Check for the Spring Training motif and confirm against the set checklist."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-green-spring-training",
+      "name": "Green Spring Training",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Spring Training",
+      "color": "Green",
+      "finish": null,
+      "pattern": "Spring Training",
+      "kind": "parallel",
+      "aliases": [
+        "Spring Training Green"
+      ],
+      "cues": [
+        "Green treatment."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 99,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 99,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-gold-spring-training",
+      "name": "Gold Spring Training",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Spring Training",
+      "color": "Gold",
+      "finish": null,
+      "pattern": "Spring Training",
+      "kind": "parallel",
+      "aliases": [
+        "Spring Training Gold"
+      ],
+      "cues": [
+        "Gold treatment."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 50,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 50,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-orange-spring-training",
+      "name": "Orange Spring Training",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Spring Training",
+      "color": "Orange",
+      "finish": null,
+      "pattern": "Spring Training",
+      "kind": "parallel",
+      "aliases": [
+        "Spring Training Orange"
+      ],
+      "cues": [
+        "Orange treatment."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 25,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 25,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-red-spring-training",
+      "name": "Red Spring Training",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Spring Training",
+      "color": "Red",
+      "finish": null,
+      "pattern": "Spring Training",
+      "kind": "parallel",
+      "aliases": [
+        "Spring Training Red"
+      ],
+      "cues": [
+        "Red treatment."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 5,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 5,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-black-spring-training",
+      "name": "Black Spring Training",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Spring Training",
+      "color": "Black",
+      "finish": null,
+      "pattern": "Spring Training",
+      "kind": "parallel",
+      "aliases": [
+        "Spring Training Black"
+      ],
+      "cues": [
+        "Black treatment."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": 1,
+          "sources": [
+            "y25",
+            "b25",
+            "odds-25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 10,
+          "sources": [
+            "y26",
+            "b26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "b25",
+        "odds-25",
+        "y26",
+        "b26"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-holiday",
+      "name": "Holiday",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holiday",
+      "color": null,
+      "finish": null,
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Confirm the 2025 Holiday Egg Tin issue before assigning a specific holiday motif."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y25",
+            "odds-25"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "odds-25"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-purple-tinsel",
+      "name": "Purple Tinsel",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Tinsel",
+      "color": "Purple",
+      "finish": null,
+      "pattern": "Tinsel",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Purple treatment."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y26"
+          ]
+        }
+      ],
+      "sources": [
+        "y26"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-yellow-tinsel",
+      "name": "Yellow Tinsel",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Tinsel",
+      "color": "Yellow",
+      "finish": null,
+      "pattern": "Tinsel",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Yellow treatment."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y26"
+          ]
+        }
+      ],
+      "sources": [
+        "y26"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-yellow-holo-foil",
+      "name": "Yellow Holo Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holo Foil",
+      "color": "Yellow",
+      "finish": "Holo Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Yellow treatment.",
+        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 399,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-yellow-rainbow-foil",
+      "name": "Yellow Rainbow Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Rainbow Foil",
+      "color": "Yellow",
+      "finish": "Rainbow Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Yellow treatment.",
+        "Watch for a spectrum under angled light; verify the release and box format before ruling out Holo Foil."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 399,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-cherry-blossom",
+      "name": "Cherry Blossom",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Cherry Blossom",
+      "color": null,
+      "finish": null,
+      "pattern": "Cherry Blossom",
+      "kind": "parallel",
+      "aliases": [
+        "Cherry Blossom Foil"
+      ],
+      "cues": [
+        "Check for the Cherry Blossom motif and confirm against the set checklist."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 99,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-green-diamante-foil",
+      "name": "Green Diamante Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Diamante Foil",
+      "color": "Green",
+      "finish": "Diamante Foil",
+      "pattern": "Diamante Foil",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Green treatment."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 99,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-75-years-of-topps",
+      "name": "75 Years of Topps",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "75 Years of Topps",
+      "color": null,
+      "finish": null,
+      "pattern": "75 Years of Topps",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Check for the 75 Years of Topps motif and confirm against the set checklist."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 75,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-black-border",
+      "name": "Black Border",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Border",
+      "color": "Black",
+      "finish": null,
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Black treatment."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 75,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-canadian-independence-day",
+      "name": "Canadian Independence Day",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Canadian Independence Day",
+      "color": null,
+      "finish": null,
+      "pattern": "Canadian Independence Day",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Check for the Canadian Independence Day motif and confirm against the set checklist."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 67,
+          "sources": [
+            "y26"
+          ]
+        }
+      ],
+      "sources": [
+        "y26"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-gold-sandglitter",
+      "name": "Gold Sandglitter",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Sandglitter",
+      "color": "Gold",
+      "finish": null,
+      "pattern": "Sandglitter",
+      "kind": "parallel",
+      "aliases": [
+        "Sandglitter Gold"
+      ],
+      "cues": [
+        "Gold treatment.",
+        "Look for fine glitter rather than a continuous rainbow reflection."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 50,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-orange-sandglitter",
+      "name": "Orange Sandglitter",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Sandglitter",
+      "color": "Orange",
+      "finish": null,
+      "pattern": "Sandglitter",
+      "kind": "parallel",
+      "aliases": [
+        "Sandglitter Orange"
+      ],
+      "cues": [
+        "Orange treatment.",
+        "Look for fine glitter rather than a continuous rainbow reflection."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 25,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-black-sandglitter",
+      "name": "Black Sandglitter",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Sandglitter",
+      "color": "Black",
+      "finish": null,
+      "pattern": "Sandglitter",
+      "kind": "parallel",
+      "aliases": [
+        "Sandglitter Black"
+      ],
+      "cues": [
+        "Black treatment.",
+        "Look for fine glitter rather than a continuous rainbow reflection."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 10,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-red-sandglitter",
+      "name": "Red Sandglitter",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Sandglitter",
+      "color": "Red",
+      "finish": null,
+      "pattern": "Sandglitter",
+      "kind": "parallel",
+      "aliases": [
+        "Sandglitter Red"
+      ],
+      "cues": [
+        "Red treatment.",
+        "Look for fine glitter rather than a continuous rainbow reflection."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 5,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-rose-gold-holo-foil",
+      "name": "Rose Gold Holo Foil",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Holo Foil",
+      "color": "Rose Gold",
+      "finish": "Holo Foil",
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Rose Gold treatment.",
+        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 1,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-rose-gold-spring-training",
+      "name": "Rose Gold Spring Training",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Spring Training",
+      "color": "Rose Gold",
+      "finish": null,
+      "pattern": "Spring Training",
+      "kind": "parallel",
+      "aliases": [
+        "Spring Training Rose Gold"
+      ],
+      "cues": [
+        "Rose Gold treatment."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": 1,
+          "sources": [
+            "y26",
+            "b26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y26",
+        "b26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-opening-day",
+      "name": "Opening Day",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Opening Day",
+      "color": null,
+      "finish": null,
+      "pattern": null,
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Verify the Celebration box checklist; do not assume this belongs to the standalone Opening Day line."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y26"
+          ]
+        }
+      ],
+      "sources": [
+        "y26"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-pink-confetti",
+      "name": "Pink Confetti",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Confetti",
+      "color": "Pink",
+      "finish": null,
+      "pattern": "Confetti",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Pink treatment.",
+        "Scattered confetti marks distinguish the field."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y26"
+          ]
+        }
+      ],
+      "sources": [
+        "y26"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-lime-green-confetti",
+      "name": "Lime Green Confetti",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Confetti",
+      "color": "Lime Green",
+      "finish": null,
+      "pattern": "Confetti",
+      "kind": "parallel",
+      "aliases": [],
+      "cues": [
+        "Lime Green treatment.",
+        "Scattered confetti marks distinguish the field."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y26"
+          ]
+        }
+      ],
+      "sources": [
+        "y26"
+      ],
+      "status": "documented",
+      "images": [],
+      "examples": []
+    },
+    {
+      "id": "m-flagship-base-card-player-number-variations",
+      "name": "Base Card Player Number Variations",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Base Card Player Number Variations",
+      "color": null,
+      "finish": null,
+      "pattern": null,
+      "kind": "variation",
+      "aliases": [],
+      "cues": [
+        "Check the jersey number; numbering depends on the player."
+      ],
+      "releases": [
+        {
+          "year": 2025,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y25"
+          ]
+        },
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y25",
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": [],
+      "variationType": "jersey number"
+    },
+    {
+      "id": "m-flagship-base-card-rookie-1952-variation",
+      "name": "Base Card Rookie 1952 Variation",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Base Card Rookie 1952 Variation",
+      "color": null,
+      "finish": null,
+      "pattern": null,
+      "kind": "variation",
+      "aliases": [],
+      "cues": [
+        "A rookie appears in the 1952-inspired layout."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": [],
+      "variationType": "design"
+    },
+    {
+      "id": "m-flagship-base-card",
+      "name": "Base Card",
+      "manufacturer": "Topps",
+      "product": "Topps",
+      "family": "Base Card",
+      "color": null,
+      "finish": null,
+      "pattern": null,
+      "kind": "base",
+      "aliases": [],
+      "cues": [
+        "Use the standard photograph and layout as a control; gloss alone does not establish a parallel."
+      ],
+      "releases": [
+        {
+          "year": 2026,
+          "set": "Topps Series 1 Baseball",
+          "serial": null,
+          "sources": [
+            "y26",
+            "sg26"
+          ]
+        }
+      ],
+      "sources": [
+        "y26",
+        "sg26"
+      ],
+      "status": "verified",
+      "images": [],
+      "examples": []
+    }
+  ]
+}

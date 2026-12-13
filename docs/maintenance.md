@@ -1,0 +1,15 @@
+# Maintenance playbook
+
+**Publishing.** Set Pages to GitHub Actions. The Pages workflow validates pull requests without deployment permissions, builds the static site on main, and only then deploys the allowlisted files in dist/. Roll back by reverting the relevant main commit in a reviewed PR. Verify both the site and the JSON from an anonymous browser after deployment.
+
+**Discovery.** Every Monday at 16:23 UTC (08:23 PST / 09:23 PDT) or from Actions → Weekly release review → Run workflow, the checker:
+
+1. Reads the current year's [Topps checklists](https://www.topps.com/pages/checklists) and [odds](https://www.topps.com/pages/odds) indexes and BaseballCardPedia's set-by-year index. A blocking page, changed markup or missing list goes to gaps, not an empty success. If no usable observations are found the job fails. Inspect logs and rerun manually if needed.
+2. Samples the Topps, Chrome, Chrome Update and Heritage pages when available, plus four rotating Topps/Bowman titles. It only parses a top-level Parallels list, extracting short labels and explicit numeric serial denominators. It does not interpret PDF odds, copy article text or download photos. Other sports, subset tables and spelled-out print runs need manual review.
+3. Compares against labels, aliases, family names and known releases. Flags potential additions, colorways, aliases, missing photos, numbering conflicts and unresolved identities. A combined flagship page is not assumed to mean Series 1. The queue is **not** a set of verified changes. Check proposed observations against both the linked official documents and production examples.
+4. Validates the report, runs the catalog tests and build, then uses the repository token to open a draft PR containing only proposals/weekly.json. No auto-approval, auto-merge or publishing from the draft. One open discovery PR suppresses further drafts; close it when triaged. GitHub's combined “Allow GitHub Actions to create and approve pull requests” setting must be enabled; only this main-branch job requests write permissions. No personal tokens. Review workflow changes carefully.
+5. A reviewer checks source identity, duplicate spellings, relevant releases, visual differences and redistribution permission. Transfer accepted facts into a separate catalog PR per [CONTRIBUTING](../CONTRIBUTING.md). Note rejected leads in the draft, then close it. Unresolved leads can recur. For photos, follow the [rights checklist](rights-search.md).
+
+To reproduce a discovery run locally, run **python -m scripts.discover --year 2026 --slot 1** in the build environment. This writes only a proposal; change the year and week slot as needed. Review the prior year after the new year. Manually check manufacturer announcements for new material and non-Topps lines. If a site denies access, inspect publicly accessible sources manually; never bypass access controls.
+
+GitHub scheduling can be delayed or disabled for inactive public repositories. Check the Actions history periodically. Catalog access never depends on discovery services.

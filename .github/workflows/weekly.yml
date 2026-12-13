@@ -1,0 +1,44 @@
+name: Weekly release review
+on:
+  schedule:
+    - cron: '23 16 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: weekly-release-review
+jobs:
+  review:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install -r requirements.txt
+      - run: python3 -m scripts.discover
+      - run: python3 -m unittest discover -s tests -v && python3 scripts/build.py
+      - name: Open one review-only draft; never update a contributor's branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          existing=$(gh pr list --state open --base main --json headRefName --jq '[.[] | select(.headRefName | startswith("discovery/"))] | length')
+          if [ "$existing" != 0 ]; then
+            echo "::notice::Review the open discovery PR before opening another."
+            exit 0
+          fi
+          git add -- proposals/weekly.json
+          git diff --cached --quiet && exit 0
+          branch="discovery/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          git switch -c "$branch"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Propose checklist observations for human review' -- proposals/weekly.json
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin "HEAD:refs/heads/$branch"
+          gh pr create --draft --base main --head "$branch" \
+            --title "Review new release leads $(date -u +%F)" \
+            --body 'Review proposals/weekly.json and the gaps list. No entries or photos are published. Verify official set, subset, stamp, visual identity and rights. Follow CONTRIBUTING.md; transfer only approved findings to a separate catalog PR and close this draft.'

@@ -1,0 +1,366 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Trading Card Parallel Reference",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "asOf": {
+      "type": "string",
+      "format": "date"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/slug"
+          },
+          "title": {
+            "$ref": "#/$defs/text"
+          },
+          "url": {
+            "$ref": "#/$defs/url"
+          },
+          "kind": {
+            "enum": [
+              "manufacturer",
+              "publication",
+              "database",
+              "guide",
+              "museum"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "url",
+          "kind"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/entry"
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "asOf",
+    "sources",
+    "entries"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "manufacturer": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "product": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "family": {
+          "$ref": "#/$defs/text"
+        },
+        "color": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "finish": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "pattern": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "kind": {
+          "enum": [
+            "parallel",
+            "base",
+            "insert",
+            "variation",
+            "error",
+            "material",
+            "pattern",
+            "other"
+          ]
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "uniqueItems": true,
+          "minItems": 0
+        },
+        "cues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "uniqueItems": true,
+          "minItems": 0
+        },
+        "releases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "year": {
+                "type": "integer",
+                "minimum": 1800,
+                "maximum": 2200
+              },
+              "set": {
+                "$ref": "#/$defs/text"
+              },
+              "serial": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1
+              },
+              "sources": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/slug"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              },
+              "scopeNote": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "required": [
+              "year",
+              "set",
+              "serial",
+              "sources"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true,
+          "minItems": 0
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/slug"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "status": {
+          "enum": [
+            "verified",
+            "documented",
+            "review"
+          ]
+        },
+        "images": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string",
+                "pattern": "^photos/[a-z0-9_-]+[.](jpg|webp|png)$"
+              },
+              "alt": {
+                "$ref": "#/$defs/text"
+              },
+              "credit": {
+                "$ref": "#/$defs/text"
+              },
+              "license": {
+                "$ref": "#/$defs/text"
+              },
+              "rightsUrl": {
+                "$ref": "#/$defs/url"
+              },
+              "source": {
+                "$ref": "#/$defs/slug"
+              },
+              "view": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "required": [
+              "path",
+              "alt",
+              "credit",
+              "license",
+              "rightsUrl",
+              "source",
+              "view"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true,
+          "minItems": 0
+        },
+        "examples": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "url": {
+                "$ref": "#/$defs/url"
+              },
+              "label": {
+                "$ref": "#/$defs/text"
+              },
+              "source": {
+                "$ref": "#/$defs/slug"
+              },
+              "check": {
+                "enum": [
+                  "image",
+                  "unavailable",
+                  "conflict"
+                ]
+              },
+              "sectionUrl": {
+                "$ref": "#/$defs/url"
+              }
+            },
+            "required": [
+              "url",
+              "label",
+              "source"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true,
+          "minItems": 0
+        },
+        "variationType": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "normalizedName": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+$"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "manufacturer",
+        "product",
+        "family",
+        "color",
+        "finish",
+        "pattern",
+        "kind",
+        "aliases",
+        "cues",
+        "releases",
+        "sources",
+        "status",
+        "images",
+        "examples",
+        "normalizedName"
+      ],
+      "additionalProperties": false
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300,
+      "pattern": "^[^\\s\\x00-\\x1f](?:[^\\x00-\\x1f]*[^\\s\\x00-\\x1f])?$"
+    },
+    "maybe": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300,
+          "pattern": "^[^\\s\\x00-\\x1f](?:[^\\x00-\\x1f]*[^\\s\\x00-\\x1f])?$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 160
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https://[^\\s<>\"]+$",
+      "maxLength": 1800
+    },
+    "refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+        "maxLength": 160
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    }
+  }
+}

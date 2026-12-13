@@ -1,0 +1,256 @@
+{
+  "sources": [
+    {
+      "id": "psa-cobb",
+      "title": "PSA • Ty Cobb card guide, 1909–11 T206 section",
+      "url": "https://www.psacard.com/articles/articleview/9324/ty-cobb-collecting-baseball-cards-autographs-georgia-peach",
+      "kind": "publication"
+    },
+    {
+      "id": "loc-0938",
+      "title": "Library of Congress • Ty Cobb, White Borders T206 • 2008676579",
+      "url": "https://www.loc.gov/item/2008676579/",
+      "kind": "museum"
+    },
+    {
+      "id": "loc-0939",
+      "title": "Library of Congress • Ty Cobb, White Borders T206 • 2008676580",
+      "url": "https://www.loc.gov/item/2008676580/",
+      "kind": "museum"
+    },
+    {
+      "id": "loc-0940",
+      "title": "Library of Congress • Ty Cobb, White Borders T206 • 2008675174",
+      "url": "https://www.loc.gov/item/2008675174/",
+      "kind": "museum"
+    },
+    {
+      "id": "loc-0941",
+      "title": "Library of Congress • Ty Cobb, White Borders T206 • 2008676581",
+      "url": "https://www.loc.gov/item/2008676581/",
+      "kind": "museum"
+    }
+  ],
+  "entries": [
+    {
+      "id": "p-t206-cobb-green",
+      "name": "Ty Cobb · Green Portrait",
+      "manufacturer": "American Tobacco Company",
+      "product": "T206 White Borders",
+      "family": "Ty Cobb Portrait",
+      "color": "Green",
+      "finish": null,
+      "pattern": null,
+      "kind": "variation",
+      "aliases": [
+        "Ty Cobb Portrait Green Background"
+      ],
+      "cues": [
+        "Bareheaded portrait against a green field inside a white border.",
+        "This copy has a Piedmont 150 Subjects back. Other backs exist."
+      ],
+      "releases": [
+        {
+          "year": 1909,
+          "set": "1909–1911 T206 White Borders",
+          "serial": null,
+          "sources": [
+            "loc-0938",
+            "psa-cobb"
+          ]
+        }
+      ],
+      "sources": [
+        "loc-0938",
+        "psa-cobb"
+      ],
+      "status": "verified",
+      "images": [
+        {
+          "path": "photos/bbc-0938f.jpg",
+          "alt": "T206 Ty Cobb, Green Portrait, front: Bareheaded portrait against a green field inside a white border.",
+          "credit": "Library of Congress, Prints and Photographs Division, Benjamin K. Edwards Collection, LC-DIG-bbc-0938f",
+          "license": "Public domain (US)",
+          "rightsUrl": "https://www.loc.gov/item/2008676579/",
+          "source": "loc-0938",
+          "view": "front"
+        },
+        {
+          "path": "photos/bbc-0938b.jpg",
+          "alt": "T206 Ty Cobb, Green Portrait, back: Piedmont 150 Subjects",
+          "credit": "Library of Congress, Prints and Photographs Division, Benjamin K. Edwards Collection, LC-DIG-bbc-0938b",
+          "license": "Public domain (US)",
+          "rightsUrl": "https://www.loc.gov/item/2008676579/",
+          "source": "loc-0938",
+          "view": "back"
+        }
+      ],
+      "examples": [],
+      "variationType": "background"
+    },
+    {
+      "id": "p-t206-cobb-red",
+      "name": "Ty Cobb · Red Portrait",
+      "manufacturer": "American Tobacco Company",
+      "product": "T206 White Borders",
+      "family": "Ty Cobb Portrait",
+      "color": "Red",
+      "finish": null,
+      "pattern": null,
+      "kind": "variation",
+      "aliases": [
+        "Ty Cobb Portrait Red Background"
+      ],
+      "cues": [
+        "Bareheaded portrait against a red field inside a white border.",
+        "This copy has a Piedmont 350 Subjects back. Other backs exist."
+      ],
+      "releases": [
+        {
+          "year": 1909,
+          "set": "1909–1911 T206 White Borders",
+          "serial": null,
+          "sources": [
+            "loc-0939",
+            "psa-cobb"
+          ]
+        }
+      ],
+      "sources": [
+        "loc-0939",
+        "psa-cobb"
+      ],
+      "status": "verified",
+      "images": [
+        {
+          "path": "photos/bbc-0939f.jpg",
+          "alt": "T206 Ty Cobb, Red Portrait, front: Bareheaded portrait against a red field inside a white border.",
+          "credit": "Library of Congress, Prints and Photographs Division, Benjamin K. Edwards Collection, LC-DIG-bbc-0939f",
+          "license": "Public domain (US)",
+          "rightsUrl": "https://www.loc.gov/item/2008676580/",
+          "source": "loc-0939",
+          "view": "front"
+        },
+        {
+          "path": "photos/bbc-0939b.jpg",
+          "alt": "T206 Ty Cobb, Red Portrait, back: Piedmont 350 Subjects",
+          "credit": "Library of Congress, Prints and Photographs Division, Benjamin K. Edwards Collection, LC-DIG-bbc-0939b",
+          "license": "Public domain (US)",
+          "rightsUrl": "https://www.loc.gov/item/2008676580/",
+          "source": "loc-0939",
+          "view": "back"
+        }
+      ],
+      "examples": [],
+      "variationType": "background"
+    },
+    {
+      "id": "p-t206-cobb-off",
+      "name": "Ty Cobb · Bat Off Shoulder",
+      "manufacturer": "American Tobacco Company",
+      "product": "T206 White Borders",
+      "family": "Ty Cobb Batting Pose",
+      "color": null,
+      "finish": null,
+      "pattern": null,
+      "kind": "variation",
+      "aliases": [],
+      "cues": [
+        "The bat rises nearly vertically to the right, away from the shoulder.",
+        "This copy has a Polar Bear back. Other backs exist."
+      ],
+      "releases": [
+        {
+          "year": 1909,
+          "set": "1909–1911 T206 White Borders",
+          "serial": null,
+          "sources": [
+            "loc-0940",
+            "psa-cobb"
+          ]
+        }
+      ],
+      "sources": [
+        "loc-0940",
+        "psa-cobb"
+      ],
+      "status": "verified",
+      "images": [
+        {
+          "path": "photos/bbc-0940f.jpg",
+          "alt": "T206 Ty Cobb, Bat Off Shoulder, front: The bat rises nearly vertically to the right, away from the shoulder.",
+          "credit": "Library of Congress, Prints and Photographs Division, Benjamin K. Edwards Collection, LC-DIG-bbc-0940f",
+          "license": "Public domain (US)",
+          "rightsUrl": "https://www.loc.gov/item/2008675174/",
+          "source": "loc-0940",
+          "view": "front"
+        },
+        {
+          "path": "photos/bbc-0940b.jpg",
+          "alt": "T206 Ty Cobb, Bat Off Shoulder, back: Polar Bear",
+          "credit": "Library of Congress, Prints and Photographs Division, Benjamin K. Edwards Collection, LC-DIG-bbc-0940b",
+          "license": "Public domain (US)",
+          "rightsUrl": "https://www.loc.gov/item/2008675174/",
+          "source": "loc-0940",
+          "view": "back"
+        }
+      ],
+      "examples": [],
+      "variationType": "pose"
+    },
+    {
+      "id": "p-t206-cobb-on",
+      "name": "Ty Cobb · Bat On Shoulder",
+      "manufacturer": "American Tobacco Company",
+      "product": "T206 White Borders",
+      "family": "Ty Cobb Batting Pose",
+      "color": null,
+      "finish": null,
+      "pattern": null,
+      "kind": "variation",
+      "aliases": [],
+      "cues": [
+        "The bat tilts from the lower right toward the collar, resting against the shoulder.",
+        "This copy has a Piedmont 350 Subjects back. Other backs exist."
+      ],
+      "releases": [
+        {
+          "year": 1909,
+          "set": "1909–1911 T206 White Borders",
+          "serial": null,
+          "sources": [
+            "loc-0941",
+            "psa-cobb"
+          ]
+        }
+      ],
+      "sources": [
+        "loc-0941",
+        "psa-cobb"
+      ],
+      "status": "verified",
+      "images": [
+        {
+          "path": "photos/bbc-0941f.jpg",
+          "alt": "T206 Ty Cobb, Bat On Shoulder, front: The bat tilts from the lower right toward the collar, resting against the shoulder.",
+          "credit": "Library of Congress, Prints and Photographs Division, Benjamin K. Edwards Collection, LC-DIG-bbc-0941f",
+          "license": "Public domain (US)",
+          "rightsUrl": "https://www.loc.gov/item/2008676581/",
+          "source": "loc-0941",
+          "view": "front"
+        },
+        {
+          "path": "photos/bbc-0941b.jpg",
+          "alt": "T206 Ty Cobb, Bat On Shoulder, back: Piedmont 350 Subjects",
+          "credit": "Library of Congress, Prints and Photographs Division, Benjamin K. Edwards Collection, LC-DIG-bbc-0941b",
+          "license": "Public domain (US)",
+          "rightsUrl": "https://www.loc.gov/item/2008676581/",
+          "source": "loc-0941",
+          "view": "back"
+        }
+      ],
+      "examples": [],
+      "variationType": "pose"
+    }
+  ]
+}
