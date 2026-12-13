@@ -1,0 +1,1810 @@
+{
+  "year": 2026,
+  "status": "review-only",
+  "official": {},
+  "releaseLinks": {
+    "2026 Bowman": "https://baseballcardpedia.com/index.php/2026_Bowman",
+    "2026 Bowman Chrome": "https://baseballcardpedia.com/index.php/2026_Bowman_Chrome",
+    "2026 Bowman Chrome Mega Box": "https://baseballcardpedia.com/index.php/2026_Bowman_Chrome_Mega_Box",
+    "2026 Bowman Sapphire Chrome": "https://baseballcardpedia.com/index.php/2026_Bowman_Sapphire_Chrome",
+    "2026 Topps": "https://baseballcardpedia.com/index.php/2026_Topps",
+    "2026 Topps 205": "https://baseballcardpedia.com/index.php/2026_Topps_205",
+    "2026 Topps Chrome": "https://baseballcardpedia.com/index.php/2026_Topps_Chrome",
+    "2026 Topps Chrome Black": "https://baseballcardpedia.com/index.php/2026_Topps_Chrome_Black",
+    "2026 Topps Chrome Logofractor": "https://baseballcardpedia.com/index.php/2026_Topps_Chrome_Logofractor",
+    "2026 Topps Chrome NSCC": "https://baseballcardpedia.com/index.php/2026_Topps_Chrome_NSCC",
+    "2026 Topps Chrome Samurai Japan": "https://baseballcardpedia.com/index.php/2026_Topps_Chrome_Samurai_Japan",
+    "2026 Topps Chrome Update": "https://baseballcardpedia.com/index.php/2026_Topps_Chrome_Update",
+    "2026 Topps Collector Kit": "https://baseballcardpedia.com/index.php/2026_Topps_Collector_Kit",
+    "2026 Topps Cosmic Chrome": "https://baseballcardpedia.com/index.php/2026_Topps_Cosmic_Chrome",
+    "2026 Topps Dynamic Duals": "https://baseballcardpedia.com/index.php/2026_Topps_Dynamic_Duals",
+    "2026 Topps Five Star": "https://baseballcardpedia.com/index.php/2026_Topps_Five_Star",
+    "2026 Topps Flagship Collection": "https://baseballcardpedia.com/index.php/2026_Topps_Flagship_Collection",
+    "2026 Topps Flagship Collection Update": "https://baseballcardpedia.com/index.php/2026_Topps_Flagship_Collection_Update",
+    "2026 Topps Gilded Collection": "https://baseballcardpedia.com/index.php/2026_Topps_Gilded_Collection",
+    "2026 Topps Heritage": "https://baseballcardpedia.com/index.php/2026_Topps_Heritage",
+    "2026 Topps Hobby Rip Night": "https://baseballcardpedia.com/index.php/2026_Topps_Hobby_Rip_Night",
+    "2026 Topps Holiday": "https://baseballcardpedia.com/index.php/2026_Topps_Holiday",
+    "2026 Topps Museum Collection": "https://baseballcardpedia.com/index.php/2026_Topps_Museum_Collection",
+    "2026 Topps Museum Collection WBC": "https://baseballcardpedia.com/index.php/2026_Topps_Museum_Collection_WBC",
+    "2026 Topps Now All-Star Game": "https://baseballcardpedia.com/index.php/2026_Topps_Now_All-Star_Game",
+    "2026 Topps Now WBC": "https://baseballcardpedia.com/index.php/2026_Topps_Now_WBC",
+    "2026 Topps Now World Series Champions": "https://baseballcardpedia.com/index.php/2026_Topps_Now_World_Series_Champions",
+    "2026 Topps Pristine": "https://baseballcardpedia.com/index.php/2026_Topps_Pristine",
+    "2026 Topps Pro Debut": "https://baseballcardpedia.com/index.php/2026_Topps_Pro_Debut",
+    "2026 Topps Sapphire Chrome": "https://baseballcardpedia.com/index.php/2026_Topps_Sapphire_Chrome",
+    "2026 Topps Tier One": "https://baseballcardpedia.com/index.php/2026_Topps_Tier_One",
+    "2026 Topps Tribute": "https://baseballcardpedia.com/index.php/2026_Topps_Tribute",
+    "2026 Topps Update": "https://baseballcardpedia.com/index.php/2026_Topps_Update",
+    "2026 Topps X KAWS": "https://baseballcardpedia.com/index.php/2026_Topps_X_KAWS"
+  },
+  "candidates": [
+    {
+      "release": "2026 Topps",
+      "name": "Rainbow Foil",
+      "serial": null,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-rainbow-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Holo Foil",
+      "serial": null,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-holo-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Diamante Foil",
+      "serial": null,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-diamante-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Silver Crackle Foilboard",
+      "serial": null,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-silver-crackle-foilboard"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Topps Pattern Foil",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Sandglitter",
+      "serial": null,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-sandglitter"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Pink Diamante Foil",
+      "serial": null,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-pink-diamante-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Aqua Rainbow Foil",
+      "serial": null,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-aqua-rainbow-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Aqua Holo Foil",
+      "serial": null,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-aqua-holo-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Golden Mirror Image",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Gold",
+      "serial": 2026,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-gold"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Pink Holo Foil",
+      "serial": null,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-pink-holo-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Yellow Rainbow Foil",
+      "serial": 399,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-yellow-rainbow-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Yellow Holo Foil",
+      "serial": 399,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-yellow-holo-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Purple Rainbow Foil",
+      "serial": 250,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-purple-rainbow-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Purple Holo Foil",
+      "serial": 250,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-purple-holo-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Blue Rainbow Foil",
+      "serial": 150,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-blue-rainbow-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Blue Holo Foil",
+      "serial": 150,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-blue-holo-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Green Rainbow Foil",
+      "serial": 99,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-green-rainbow-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Green Holo Foil",
+      "serial": 99,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-green-holo-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Green Diamante Foil",
+      "serial": 99,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-green-diamante-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Cherry Blossom",
+      "serial": 99,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-cherry-blossom"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Independence Day",
+      "serial": 76,
+      "reason": "release-check",
+      "matches": [
+        "g-topps-independence-day"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "75th Anniversary",
+      "serial": 75,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Black",
+      "serial": 75,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-black"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Gold Rainbow Foil",
+      "serial": 50,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-gold-rainbow-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Gold Sandglitter",
+      "serial": 50,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-gold-sandglitter"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Gold Holo Foil",
+      "serial": 50,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-gold-holo-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Gold Diamante Foil",
+      "serial": 50,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-gold-diamante-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Canvas",
+      "serial": 50,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-canvas"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Orange Rainbow Foil",
+      "serial": 25,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-orange-rainbow-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Orange Sandglitter",
+      "serial": 25,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-orange-sandglitter"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Orange Holo Foil",
+      "serial": 25,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-orange-holo-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Orange Diamante Foil",
+      "serial": 25,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-orange-diamante-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Wood",
+      "serial": 25,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-wood"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Memorial Day Camouflage",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Black Rainbow Foil",
+      "serial": null,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-black-rainbow-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Black Sandglitter",
+      "serial": null,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-black-sandglitter"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Black Holo Foil",
+      "serial": null,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-black-holo-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Black Diamante Foil",
+      "serial": null,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-black-diamante-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Red Rainbow Foil",
+      "serial": null,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-red-rainbow-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Red Sandglitter",
+      "serial": null,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-red-sandglitter"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Red Holo Foil",
+      "serial": null,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-red-holo-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Red Diamante Foil",
+      "serial": null,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-red-diamante-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "FoilFractor",
+      "serial": null,
+      "reason": "alias-check",
+      "matches": [
+        "m-flagship-foilfractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Rose Gold Holo Foil",
+      "serial": null,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-rose-gold-holo-foil"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps",
+      "name": "Printing Plates",
+      "serial": null,
+      "reason": "release-check",
+      "matches": [
+        "m-flagship-printing-plates"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "X-Fractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-x-fractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Baseball Seams Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-baseball-seams-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Geometric Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-geometric-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Prism Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-prism-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Wave Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-wave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Raywave Refractor",
+      "serial": null,
+      "reason": "alias-check",
+      "matches": [
+        "g-topps-chrome-raywave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Topps Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-topps-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Negative Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-negative-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Red, White, & Blue Refractor",
+      "serial": null,
+      "reason": "alias-check",
+      "matches": [
+        "m-chrome-red-white-and-blue-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Lightboard Logo",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Pink Refractor",
+      "serial": 250,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-pink-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Aqua Refractor",
+      "serial": 199,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-aqua-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Aqua X-Fractor",
+      "serial": 199,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-aqua-x-fractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Aqua Raywave Refractor",
+      "serial": 199,
+      "reason": "alias-check",
+      "matches": [
+        "m-chrome-aqua-raywave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Blue Refractor",
+      "serial": 150,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-blue-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Blue Raywave Refractor",
+      "serial": 150,
+      "reason": "alias-check",
+      "matches": [
+        "m-chrome-blue-raywave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Blue Wave Refractor",
+      "serial": 150,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-blue-wave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Blue X-Fractor",
+      "serial": 150,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-blue-x-fractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Green Refractor",
+      "serial": 99,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-green-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Green Wave Refractor",
+      "serial": 99,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-green-wave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Green RayWave Refractor",
+      "serial": 99,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-green-raywave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Green X-Fractor",
+      "serial": 99,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-green-x-fractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Green Geometric Refractors",
+      "serial": 99,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "75th Anniversary Refractor",
+      "serial": 75,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-75th-anniversary-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Purple Refractor",
+      "serial": 75,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-purple-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Purple Wave Refractor",
+      "serial": 75,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-purple-wave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Purple RayWave Refractor",
+      "serial": 75,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-purple-raywave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Purple X-Fractor",
+      "serial": 75,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-purple-x-fractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Purple Geometric Refractors",
+      "serial": 75,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Gold Refractor",
+      "serial": 50,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-gold-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Gold Wave Refractor",
+      "serial": 50,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-gold-wave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Gold RayWave Refractor",
+      "serial": 50,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-gold-raywave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Gold X-Fractor",
+      "serial": 50,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-gold-x-fractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Gold Geometric Refractors",
+      "serial": 50,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "White Refractor",
+      "serial": 30,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-white-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Orange Refractor",
+      "serial": 25,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-orange-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Orange Wave Refractor",
+      "serial": 25,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-orange-wave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Orange RayWave Refractor",
+      "serial": 25,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-orange-raywave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Orange X-Fractor",
+      "serial": 25,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-orange-x-fractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Orange Geometric Refractors",
+      "serial": 25,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Black Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-black-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Black Wave Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-black-wave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Black RayWave Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-black-raywave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Black X-Fractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-black-x-fractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Black Geometric Refractors",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Red Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-red-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Red Wave Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-red-wave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Red Geometric Refractors",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Tie-Dye Geometric Refractors",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "SuperFractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-superfractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome",
+      "name": "Printing Plates",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-printing-plates"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Prism Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-prism-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Wave Refractror",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "RayWave Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-raywave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Red, White, & Blue Refractor",
+      "serial": null,
+      "reason": "alias-check",
+      "matches": [
+        "m-chrome-red-white-and-blue-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Geometric Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-geometric-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Baseball Seams Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-baseball-seams-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Negative Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-negative-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Yellow Refractor",
+      "serial": 275,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-yellow-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Pink Refractor",
+      "serial": 250,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-pink-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Pink Lava Refractor",
+      "serial": 250,
+      "reason": "possible-color",
+      "matches": [
+        "m-chrome-aqua-lava-refractor",
+        "m-chrome-black-lava-refractor",
+        "m-chrome-blue-lava-refractor",
+        "m-chrome-gold-lava-refractor",
+        "m-chrome-green-lava-refractor",
+        "m-chrome-orange-lava-refractor",
+        "m-chrome-purple-lava-refractor",
+        "m-chrome-red-lava-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Aqua Refractor",
+      "serial": 199,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-aqua-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Aqua Lava Refractor",
+      "serial": 199,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-aqua-lava-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Aqua RayWave Refractor",
+      "serial": 199,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-aqua-raywave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Aqua Wave Refractor",
+      "serial": 199,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-aqua-wave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Blue Refractor",
+      "serial": 150,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-blue-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Blue Lava Refractor",
+      "serial": 150,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-blue-lava-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Blue RayWave Refractor",
+      "serial": 150,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-blue-raywave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Blue Wave Refractor",
+      "serial": 150,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-blue-wave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Green Refractor",
+      "serial": 99,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-green-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Green Lava Refractor",
+      "serial": 99,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-green-lava-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Green Geometric Refractor",
+      "serial": 99,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-green-geometric-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Green RayWave Refractor",
+      "serial": 99,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-green-raywave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Green Wave Refractor",
+      "serial": 99,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-green-wave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Purple Refractor",
+      "serial": 75,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-purple-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Purple Lava Refractor",
+      "serial": 75,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-purple-lava-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Purple RayWave Refractor",
+      "serial": 75,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-purple-raywave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Purple Wave Refractor",
+      "serial": 75,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-purple-wave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "75th Anniversary Refractor",
+      "serial": 75,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-75th-anniversary-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Gold Refractor",
+      "serial": 50,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-gold-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Gold Geometric Refractor",
+      "serial": 50,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-gold-geometric-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Gold Lava Refractor",
+      "serial": 50,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-gold-lava-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Gold RayWave Refractor",
+      "serial": 50,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-gold-raywave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Gold Wave Refractor",
+      "serial": 50,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-gold-wave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "White Refractor",
+      "serial": 30,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-white-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Orange Refractor",
+      "serial": 25,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-orange-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Orange Geometric Refractor",
+      "serial": 25,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-orange-geometric-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Orange Lava Refractor",
+      "serial": 25,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-orange-lava-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Orange RayWave Refractor",
+      "serial": 25,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-orange-raywave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Orange Wave Refractor",
+      "serial": 25,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-orange-wave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Molten Mercury Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-molten-mercury-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Black Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-black-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Black Geometric Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-black-geometric-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Black Lava Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-black-lava-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Black RayWave Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-black-raywave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Black Wave Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-black-wave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Red Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-red-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Red Geometric Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-red-geometric-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Red Lava Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "m-chrome-red-lava-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Red Wave Refractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-red-wave-refractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "FrozenFractor",
+      "serial": null,
+      "reason": "identity-review",
+      "matches": [
+        "m-chrome-frozenfractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "SuperFractor",
+      "serial": null,
+      "reason": "photo-needed",
+      "matches": [
+        "g-topps-chrome-superfractor"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Chrome Update",
+      "name": "Printing Plate",
+      "serial": null,
+      "reason": "possible-color",
+      "matches": [
+        "g-topps-chrome-black-printing-plate",
+        "g-topps-chrome-cyan-printing-plate",
+        "g-topps-chrome-magenta-printing-plate",
+        "g-topps-chrome-yellow-printing-plate"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Heritage",
+      "name": "Dark Gray",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Heritage",
+      "name": "Dark Green",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Heritage",
+      "name": "Red",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Heritage",
+      "name": "Light Purple",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Heritage",
+      "name": "Dark Yellow",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Heritage",
+      "name": "Deckle Edge",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Heritage",
+      "name": "Orange",
+      "serial": 77,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Heritage",
+      "name": "Black",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Heritage",
+      "name": "Flip Stock",
+      "serial": null,
+      "reason": "release-check",
+      "matches": [
+        "g-topps-heritage-flip-stock"
+      ],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Now All-Star Game",
+      "name": "LogoFractor",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Now All-Star Game",
+      "name": "Green",
+      "serial": 99,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Now All-Star Game",
+      "name": "Gold",
+      "serial": 50,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Now All-Star Game",
+      "name": "Orange",
+      "serial": 25,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Now All-Star Game",
+      "name": "Black",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Now All-Star Game",
+      "name": "Red",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Now All-Star Game",
+      "name": "FoilFractor",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Now World Series Champions",
+      "name": "Green",
+      "serial": 99,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Now World Series Champions",
+      "name": "Gold",
+      "serial": 50,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Now World Series Champions",
+      "name": "Orange",
+      "serial": 25,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Now World Series Champions",
+      "name": "Black",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Now World Series Champions",
+      "name": "Red",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Now World Series Champions",
+      "name": "FoilFractor",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Pristine",
+      "name": "Refractor",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Pristine",
+      "name": "Aqua Refractor",
+      "serial": 150,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Pristine",
+      "name": "Purple Refractor",
+      "serial": 99,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Pristine",
+      "name": "Blue Refractor",
+      "serial": 75,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Pristine",
+      "name": "Gold Refractor",
+      "serial": 50,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Pristine",
+      "name": "Orange Refractor",
+      "serial": 25,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Pristine",
+      "name": "Pink Refractor",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Pristine",
+      "name": "Primaries Refractor",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Pristine",
+      "name": "Red Refractor",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    },
+    {
+      "release": "2026 Topps Pristine",
+      "name": "SuperFractor",
+      "serial": null,
+      "reason": "possible-new-label",
+      "matches": [],
+      "imageReview": "verify identity and reuse permission"
+    }
+  ],
+  "gaps": [
+    "https://www.topps.com/pages/checklists",
+    "https://www.topps.com/pages/odds",
+    "https://baseballcardpedia.com/index.php/2026_Topps_Now_WBC"
+  ]
+}
