@@ -4,40 +4,40 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Find trading card parallels by color, finish, pattern and set. Compare source-backed names and release-specific numbering.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; img-src 'self'">
+<meta name="description" content="A visual index of trading card parallels. Search by name, product, pattern, color, year or serial denominator.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; style-src 'self'; script-src 'self'; connect-src 'self'; img-src 'self' https://beckett-www.s3.amazonaws.com">
 <meta name="referrer" content="no-referrer">
 <title>Parallel Index · Trading Card Parallel Reference</title>
 <link rel="icon" href="./mark.svg"><link rel="stylesheet" href="./styles.css">
 <script src="./app.js" defer></script>
 </head>
 <body>
-<header><nav class="wrap">
-<a href="./" class="brand"><img src="./mark.svg" width="36" height="36" alt="">Parallel Index</a>
-<div class="tools"><a href="./reference.json" download>JSON ↓</a>
-<a href="https://github.com/niceguy4/trading-card-parallel-reference" target="_blank" rel="noopener">GitHub ↗</a>
-<button type="button" aria-label="Toggle color mode" id="theme" title="Toggle color mode">◐</button></div>
-</nav></header>
-<main class="wrap" id="main">
-<section id="catalog">
-<div class="top">
-<div><div class="eyebrow">Trading card field guide</div><h1>Find a parallel<span>.</span></h1></div>
-<div class="search"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="2"/><path d="m15 15 6 6" stroke="currentColor" stroke-width="2"/></svg>
-<input id="q" type="search" aria-label="Search the catalog" placeholder="Green RayWave, /25, 2026…" autocomplete="off"><kbd>/</kbd></div>
+<header><div class="wrap bar">
+<h1><img src="./mark.svg" width="33" height="33" alt="">Parallel Index</h1>
+<input id="q" type="search" aria-label="Search the catalog" placeholder="Search name, color, set or /25…" autocomplete="off">
+<button id="filtersToggle" aria-controls="filters" aria-expanded="false">Filters</button>
+<button aria-label="Toggle color mode" id="theme" title="Toggle color mode">◐</button>
+</div><div class="wrap" id="filters" hidden></div></header>
+<main class="wrap">
+<div class="info">
+<button id="load" hidden aria-pressed="false"></button>
+<strong id="results" role="status">Loading…</strong>
+<button id="reset" hidden>Clear ×</button>
 </div>
-<div class="controls"><div id="modes" role="group" aria-label="Browse by evidence"></div>
-<button id="filtersToggle" aria-controls="filters" aria-expanded="false">Filters +</button></div>
-<div id="filters" hidden></div>
-<div class="summary"><strong id="results" role="status">Loading…</strong><button id="reset" hidden>Clear all ×</button>
-<label>Sort <select id="order"><option value="featured">Featured</option><option value="name">A–Z</option><option value="newest">Newest release</option></select></label></div>
-<div class="legend">Color keys are navigation aids, not card images. ↗ opens a third-party reference.</div>
-<div id="gallery"></div><button type="button" class="primary" id="more" hidden>Show more</button>
-</section><section id="page" hidden></section>
-<noscript>For search, enable JavaScript. The complete catalog is available as <a href="./reference.json">JSON</a>.</noscript>
+<div id="gallery"></div>
+<section id="missing" hidden><h2 id="missingTitle"></h2><div id="names"></div></section>
+<noscript>Enable JavaScript or download the <a href="./reference.json">catalog</a>.</noscript>
 </main>
-<aside id="tray" aria-label="Selected entries" hidden></aside>
-<dialog id="viewer"><button id="close" aria-label="Close photo">×</button><figure></figure></dialog>
-<footer><div class="wrap"><div>Foundational reference: <a id="guide" target="_blank" rel="noopener">Sundocollectables · archived guide ↗</a><br><span id="stamp"></span></div>
-<div><a href="./schema.json">Schema</a> · <a href="https://github.com/niceguy4/trading-card-parallel-reference/blob/main/docs/rights-search.md">Photo rights</a> · <a href="https://github.com/niceguy4/trading-card-parallel-reference/issues/new/choose">Contribute ↗</a></div></div></footer>
+<dialog id="viewer" aria-labelledby="name">
+<button id="close" aria-label="Close image">×</button>
+<img id="large" alt="">
+<h2 id="name"></h2>
+<div id="credit"></div>
+<button id="flip" hidden>Show back</button>
+</dialog>
+<footer class="wrap">
+<span>Based on the <a id="guide" target="_blank" rel="noopener">Sundocollectables archive ↗</a></span>
+<span><a href="./reference.json" download>JSON ↓</a> · <a href="https://github.com/niceguy4/trading-card-parallel-reference">GitHub ↗</a></span>
+</footer>
 </body>
 </html>

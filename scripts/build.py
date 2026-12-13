@@ -116,6 +116,16 @@ def validate(catalog):
             public_url(link["url"])
             if "sectionUrl" in link:
                 public_url(link["sectionUrl"])
+            if "previewUrl" in link:
+                preview = link["previewUrl"]
+                public_url(preview)
+                origin = "https://beckett-www.s3.amazonaws.com/news/news-content/uploads/"
+                if (e["status"] == "review" or link["source"] != "sundo"
+                        or link.get("check") == "conflict" or not link.get("sectionUrl")
+                        or not preview.startswith(origin)
+                        or not re.fullmatch(r"[a-zA-Z0-9_/-]+[.](?:jpg|jpeg|webp|png)", preview[len(origin):], re.I)
+                        or link["url"] != "https://web.archive.org/web/20241207111450im_/" + preview):
+                    raise ValueError(f"{uid}: invalid guide preview")
             if link["source"] not in refs:
                 raise ValueError(f"{uid}: example needs provenance")
         for pic in e["images"]:

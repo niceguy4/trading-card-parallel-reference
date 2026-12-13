@@ -72,6 +72,25 @@ class CatalogTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             validate(c)
 
+    def test_no_inferred_cues(self):
+        c = self.sample()
+        c["entries"][0]["cues"] = ["Unsupported observation"]
+        with self.assertRaises(ValueError):
+            validate(c)
+
+    def test_wrong_preview_rejected(self):
+        c = self.sample()
+        link = next(x for x in c["entries"][0]["examples"] if x.get("previewUrl"))
+        link["previewUrl"] = "https://beckett-www.s3.amazonaws.com/news/news-content/uploads/different.jpg"
+        with self.assertRaisesRegex(ValueError, "invalid guide preview"):
+            validate(c)
+
+    def test_review_not_previewed(self):
+        c = self.sample()
+        c["entries"][0]["status"] = "review"
+        with self.assertRaisesRegex(ValueError, "invalid guide preview"):
+            validate(c)
+
     def test_no_missing_credit(self):
         c = self.sample()
         entry = copy.deepcopy(self.index["p-t206-cobb-green"])

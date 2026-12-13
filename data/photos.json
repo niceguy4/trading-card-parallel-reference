@@ -45,10 +45,7 @@
       "aliases": [
         "Ty Cobb Portrait Green Background"
       ],
-      "cues": [
-        "Bareheaded portrait against a green field inside a white border.",
-        "This copy has a Piedmont 150 Subjects back. Other backs exist."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 1909,
@@ -68,7 +65,7 @@
       "images": [
         {
           "path": "photos/bbc-0938f.jpg",
-          "alt": "T206 Ty Cobb, Green Portrait, front: Bareheaded portrait against a green field inside a white border.",
+          "alt": "T206 White Borders · Ty Cobb · Green Portrait · front",
           "credit": "Library of Congress, Prints and Photographs Division, Benjamin K. Edwards Collection, LC-DIG-bbc-0938f",
           "license": "Public domain (US)",
           "rightsUrl": "https://www.loc.gov/item/2008676579/",
@@ -77,7 +74,7 @@
         },
         {
           "path": "photos/bbc-0938b.jpg",
-          "alt": "T206 Ty Cobb, Green Portrait, back: Piedmont 150 Subjects",
+          "alt": "T206 White Borders · Ty Cobb · Green Portrait · back",
           "credit": "Library of Congress, Prints and Photographs Division, Benjamin K. Edwards Collection, LC-DIG-bbc-0938b",
           "license": "Public domain (US)",
           "rightsUrl": "https://www.loc.gov/item/2008676579/",
@@ -101,10 +98,7 @@
       "aliases": [
         "Ty Cobb Portrait Red Background"
       ],
-      "cues": [
-        "Bareheaded portrait against a red field inside a white border.",
-        "This copy has a Piedmont 350 Subjects back. Other backs exist."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 1909,
@@ -124,7 +118,7 @@
       "images": [
         {
           "path": "photos/bbc-0939f.jpg",
-          "alt": "T206 Ty Cobb, Red Portrait, front: Bareheaded portrait against a red field inside a white border.",
+          "alt": "T206 White Borders · Ty Cobb · Red Portrait · front",
           "credit": "Library of Congress, Prints and Photographs Division, Benjamin K. Edwards Collection, LC-DIG-bbc-0939f",
           "license": "Public domain (US)",
           "rightsUrl": "https://www.loc.gov/item/2008676580/",
@@ -133,7 +127,7 @@
         },
         {
           "path": "photos/bbc-0939b.jpg",
-          "alt": "T206 Ty Cobb, Red Portrait, back: Piedmont 350 Subjects",
+          "alt": "T206 White Borders · Ty Cobb · Red Portrait · back",
           "credit": "Library of Congress, Prints and Photographs Division, Benjamin K. Edwards Collection, LC-DIG-bbc-0939b",
           "license": "Public domain (US)",
           "rightsUrl": "https://www.loc.gov/item/2008676580/",
@@ -155,10 +149,7 @@
       "pattern": null,
       "kind": "variation",
       "aliases": [],
-      "cues": [
-        "The bat rises nearly vertically to the right, away from the shoulder.",
-        "This copy has a Polar Bear back. Other backs exist."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 1909,
@@ -178,7 +169,7 @@
       "images": [
         {
           "path": "photos/bbc-0940f.jpg",
-          "alt": "T206 Ty Cobb, Bat Off Shoulder, front: The bat rises nearly vertically to the right, away from the shoulder.",
+          "alt": "T206 White Borders · Ty Cobb · Bat Off Shoulder · front",
           "credit": "Library of Congress, Prints and Photographs Division, Benjamin K. Edwards Collection, LC-DIG-bbc-0940f",
           "license": "Public domain (US)",
           "rightsUrl": "https://www.loc.gov/item/2008675174/",
@@ -187,7 +178,7 @@
         },
         {
           "path": "photos/bbc-0940b.jpg",
-          "alt": "T206 Ty Cobb, Bat Off Shoulder, back: Polar Bear",
+          "alt": "T206 White Borders · Ty Cobb · Bat Off Shoulder · back",
           "credit": "Library of Congress, Prints and Photographs Division, Benjamin K. Edwards Collection, LC-DIG-bbc-0940b",
           "license": "Public domain (US)",
           "rightsUrl": "https://www.loc.gov/item/2008675174/",
@@ -209,10 +200,7 @@
       "pattern": null,
       "kind": "variation",
       "aliases": [],
-      "cues": [
-        "The bat tilts from the lower right toward the collar, resting against the shoulder.",
-        "This copy has a Piedmont 350 Subjects back. Other backs exist."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 1909,
@@ -232,7 +220,7 @@
       "images": [
         {
           "path": "photos/bbc-0941f.jpg",
-          "alt": "T206 Ty Cobb, Bat On Shoulder, front: The bat tilts from the lower right toward the collar, resting against the shoulder.",
+          "alt": "T206 White Borders · Ty Cobb · Bat On Shoulder · front",
           "credit": "Library of Congress, Prints and Photographs Division, Benjamin K. Edwards Collection, LC-DIG-bbc-0941f",
           "license": "Public domain (US)",
           "rightsUrl": "https://www.loc.gov/item/2008676581/",
@@ -241,7 +229,7 @@
         },
         {
           "path": "photos/bbc-0941b.jpg",
-          "alt": "T206 Ty Cobb, Bat On Shoulder, back: Piedmont 350 Subjects",
+          "alt": "T206 White Borders · Ty Cobb · Bat On Shoulder · back",
           "credit": "Library of Congress, Prints and Photographs Division, Benjamin K. Edwards Collection, LC-DIG-bbc-0941b",
           "license": "Public domain (US)",
           "rightsUrl": "https://www.loc.gov/item/2008676581/",

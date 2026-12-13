@@ -121,10 +121,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Magenta treatment.",
-        "Tilt under a single light to check for a rainbow shift beyond ordinary Chrome gloss."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2023,
@@ -154,10 +151,7 @@
       "pattern": "Speckle",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Magenta treatment.",
-        "Small flecks interrupt the reflective field."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2023,
@@ -195,10 +189,7 @@
       "pattern": "Speckle",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Purple treatment.",
-        "Small flecks interrupt the reflective field."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2023,
@@ -236,9 +227,7 @@
       "pattern": "Sonar",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Purple treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2023,
@@ -276,10 +265,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Aqua treatment.",
-        "Tilt under a single light to check for a rainbow shift beyond ordinary Chrome gloss."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2023,
@@ -353,9 +339,7 @@
       "pattern": "Lava",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Large luminous patches interrupt the background rather than forming a regular grid."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2023,
@@ -419,9 +403,7 @@
       "pattern": "Sonar",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Blue treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2023,
@@ -461,9 +443,7 @@
       "aliases": [
         "Green Sonar"
       ],
-      "cues": [
-        "Green treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2023,
@@ -503,9 +483,7 @@
       "aliases": [
         "Sub-Zero FrozenFractor"
       ],
-      "cues": [
-        "Look for a negative numerator. In 2023 the stamps run from −1/0 to −5/0, not /5."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2023,
@@ -578,9 +556,7 @@
       "pattern": "RayWave",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Look for tall undulating bands of reflected color. Standard Wave has much finer ripples."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -645,9 +621,7 @@
       "pattern": "RayWave",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Look for tall undulating bands of reflected color. Standard Wave has much finer ripples."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -712,9 +686,7 @@
       "pattern": "RayWave",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Look for tall undulating bands of reflected color. Standard Wave has much finer ripples."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -779,9 +751,7 @@
       "pattern": "RayWave",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Look for tall undulating bands of reflected color. Standard Wave has much finer ripples."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -846,9 +816,7 @@
       "pattern": "Big Apple",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Check for the Big Apple motif and confirm against the set checklist."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -877,9 +845,7 @@
       "pattern": "RayWave",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Look for tall undulating bands of reflected color. Standard Wave has much finer ripples."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -944,10 +910,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Black treatment.",
-        "Tilt under a single light to check for a rainbow shift beyond ordinary Chrome gloss."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -1012,9 +975,7 @@
       "pattern": "RayWave",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Look for tall undulating bands of reflected color. Standard Wave has much finer ripples."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -1079,10 +1040,7 @@
       "pattern": "RayWave",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Red treatment.",
-        "Trace the ripples across several areas of the card. Compare with the RayWave specimen rather than relying on color alone."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -1121,9 +1079,7 @@
       "pattern": null,
       "kind": "other",
       "aliases": [],
-      "cues": [
-        "Production plate; do not classify as an ordinary color parallel."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -1170,9 +1126,7 @@
       "pattern": "Topps",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Check for the Topps motif and confirm against the set checklist."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -1210,9 +1164,7 @@
       "pattern": "Geometric",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Look for angular shapes across the reflective area."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -1261,10 +1213,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Teal treatment.",
-        "Tilt under a single light to check for a rainbow shift beyond ordinary Chrome gloss."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -1294,9 +1243,7 @@
       "pattern": "RayWave",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Look for tall undulating bands of reflected color. Standard Wave has much finer ripples."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -1352,9 +1299,7 @@
       "pattern": "Lava",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Large luminous patches interrupt the background rather than forming a regular grid."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -1400,10 +1345,7 @@
       "pattern": "Geometric",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Green treatment.",
-        "Look for angular shapes across the reflective area."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -1450,9 +1392,7 @@
       "pattern": "Lava",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Large luminous patches interrupt the background rather than forming a regular grid."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -1498,9 +1438,7 @@
       "pattern": "Geometric",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Check each cell for pyramid-like facets, unlike the alternating flat squares on X-Fractors."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -1555,9 +1493,7 @@
       "pattern": "Lava",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Large luminous patches interrupt the background rather than forming a regular grid."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -1603,10 +1539,7 @@
       "pattern": "Geometric",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Orange treatment.",
-        "Look for angular shapes across the reflective area."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -1653,9 +1586,7 @@
       "pattern": "Lava",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Orange treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -1693,9 +1624,7 @@
       "pattern": "Geometric",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Check each cell for pyramid-like facets, unlike the alternating flat squares on X-Fractors."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -1750,9 +1679,7 @@
       "pattern": "Lava",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Black treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -1790,9 +1717,7 @@
       "pattern": "Wave",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Look for closely spaced ripples rather than the broad bands on RayWave."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -1850,10 +1775,7 @@
       "pattern": "Geometric",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Red treatment.",
-        "Look for angular shapes across the reflective area."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -1900,9 +1822,7 @@
       "pattern": "Lava",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Large luminous patches interrupt the background rather than forming a regular grid."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -1948,9 +1868,7 @@
       "pattern": null,
       "kind": "variation",
       "aliases": [],
-      "cues": [
-        "Check the Murakami variation checklist and /3 stamp; this is not the player name field."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -1980,9 +1898,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Confirm the anniversary design; /75 alone also matches the 2026 Purple Refractor."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -2028,10 +1944,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "White treatment.",
-        "Tilt under a single light to check for a rainbow shift beyond ordinary Chrome gloss."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -2078,9 +1991,7 @@
       "pattern": "Wave",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Look for closely spaced ripples rather than the broad bands on RayWave."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -2129,9 +2040,7 @@
       "pattern": "Wave",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Look for closely spaced ripples rather than the broad bands on RayWave."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -2180,9 +2089,7 @@
       "pattern": "Geometric",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Check each cell for pyramid-like facets, unlike the alternating flat squares on X-Fractors."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -2228,9 +2135,7 @@
       "pattern": "Tie-Dye Geometric",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Check for the Tie-Dye Geometric motif and confirm against the set checklist."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -2264,10 +2169,7 @@
         "Red/White/Blue Refractor",
         "Red, White & Blue Refractor"
       ],
-      "cues": [
-        "Red, White and Blue treatment.",
-        "Tilt under a single light to check for a rainbow shift beyond ordinary Chrome gloss."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -2316,9 +2218,7 @@
       "pattern": "Baseball Seams",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Look for baseball stitching in the reflective design."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -2366,10 +2266,7 @@
       "pattern": "Checkerboard",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Aqua treatment.",
-        "A grid of alternating reflective squares breaks up the background."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -2401,10 +2298,7 @@
       "pattern": "Checkerboard",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Blue treatment.",
-        "A grid of alternating reflective squares breaks up the background."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -2456,10 +2350,7 @@
       "pattern": "Checkerboard",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Green treatment.",
-        "A grid of alternating reflective squares breaks up the background."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -2511,10 +2402,7 @@
       "pattern": "Checkerboard",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Purple treatment.",
-        "A grid of alternating reflective squares breaks up the background."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -2566,10 +2454,7 @@
       "pattern": "Checkerboard",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Gold treatment.",
-        "A grid of alternating reflective squares breaks up the background."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -2621,10 +2506,7 @@
       "pattern": "Checkerboard",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Orange treatment.",
-        "A grid of alternating reflective squares breaks up the background."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -2676,10 +2558,7 @@
       "pattern": "Checkerboard",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Black treatment.",
-        "A grid of alternating reflective squares breaks up the background."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -2731,9 +2610,7 @@
       "pattern": "Topps",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Blue treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -2762,10 +2639,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Yellow treatment.",
-        "Tilt under a single light to check for a rainbow shift beyond ordinary Chrome gloss."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -2803,9 +2677,7 @@
       "pattern": "Lava",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Purple treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -2834,9 +2706,7 @@
       "pattern": "Molten Mercury",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Check for the Molten Mercury motif and confirm against the set checklist."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -2873,9 +2743,7 @@
       "pattern": "Wave",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Look for closely spaced ripples rather than the broad bands on RayWave."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -2913,9 +2781,7 @@
       "pattern": null,
       "kind": "variation",
       "aliases": [],
-      "cues": [
-        "Look for a lit team emblem behind the player."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -2980,9 +2846,7 @@
       "pattern": null,
       "kind": "variation",
       "aliases": [],
-      "cues": [
-        "Compare the player photograph with the standard card of the same number."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -3047,9 +2911,7 @@
       "pattern": null,
       "kind": "variation",
       "aliases": [],
-      "cues": [
-        "The award design changes, but the base card number stays the same."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -3090,9 +2952,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Aqua treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -3121,9 +2981,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Check for a 1/1 on the back. Some 2024 Series 1 examples lack the front First Card stamp."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -3176,9 +3034,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Gold treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -3209,9 +3065,7 @@
       "aliases": [
         "Rainbow Foilboard"
       ],
-      "cues": [
-        "Watch for a spectrum under angled light; verify the release and box format before ruling out Holo Foil."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -3266,9 +3120,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Royal Blue treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -3297,9 +3149,7 @@
       "pattern": "Crackle Foil",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Silver treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -3328,9 +3178,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Yellow treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -3359,9 +3207,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Yellow treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -3393,9 +3239,7 @@
         "Gold Parallel",
         "Gold Border"
       ],
-      "cues": [
-        "Gold treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -3448,9 +3292,7 @@
       "aliases": [
         "Blue Holofoil"
       ],
-      "cues": [
-        "Blue treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -3483,9 +3325,7 @@
       "aliases": [
         "Purple Holofoil"
       ],
-      "cues": [
-        "Purple treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -3516,9 +3356,7 @@
       "pattern": "Crackle Foil",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Green treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -3547,9 +3385,7 @@
       "pattern": "Crackle Foil",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Orange treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -3578,9 +3414,7 @@
       "pattern": "Crackle Foil",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Red treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -3609,9 +3443,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Black treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -3642,9 +3474,7 @@
       "aliases": [
         "Yellow Crackle"
       ],
-      "cues": [
-        "Yellow treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -3675,9 +3505,7 @@
       "pattern": null,
       "kind": "variation",
       "aliases": [],
-      "cues": [
-        "Check for transparency with light behind the card."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -3707,9 +3535,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Platinum treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -3738,9 +3564,7 @@
       "pattern": null,
       "kind": "other",
       "aliases": [],
-      "cues": [
-        "Production plate; do not classify as an ordinary color parallel."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -3793,9 +3617,7 @@
       "aliases": [
         "Topps Logo Foil Pattern"
       ],
-      "cues": [
-        "Check for repeated Topps branding in the foil."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -3840,9 +3662,7 @@
         "Silver Crackle Foil",
         "Silver Crackleboard Foil Board"
       ],
-      "cues": [
-        "Silver treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -3884,9 +3704,7 @@
       "pattern": "Diamante Foil",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Check for the Diamante Foil motif and confirm against the set checklist."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -3928,9 +3746,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -3976,9 +3792,7 @@
       "pattern": "Diamante Foil",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Pink treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -4020,10 +3834,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Pink treatment.",
-        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -4080,10 +3891,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Aqua treatment.",
-        "Watch for a spectrum under angled light; verify the release and box format before ruling out Holo Foil."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -4135,10 +3943,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Aqua treatment.",
-        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -4186,9 +3991,7 @@
       "aliases": [
         "Base Confetti"
       ],
-      "cues": [
-        "Scattered confetti marks distinguish the field."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -4226,9 +4029,7 @@
       "pattern": "Sandglitter",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Look for fine glitter rather than a continuous rainbow reflection."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -4276,10 +4077,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Purple treatment.",
-        "Watch for a spectrum under angled light; verify the release and box format before ruling out Holo Foil."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -4325,10 +4123,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Purple treatment.",
-        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -4374,10 +4169,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Blue treatment.",
-        "Watch for a spectrum under angled light; verify the release and box format before ruling out Holo Foil."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -4423,10 +4215,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Blue treatment.",
-        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -4472,10 +4261,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Green treatment.",
-        "Watch for a spectrum under angled light; verify the release and box format before ruling out Holo Foil."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -4521,10 +4307,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Green treatment.",
-        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -4570,10 +4353,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Gold treatment.",
-        "Watch for a spectrum under angled light; verify the release and box format before ruling out Holo Foil."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -4619,10 +4399,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Gold treatment.",
-        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -4668,9 +4445,7 @@
       "pattern": "Diamante Foil",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Gold treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -4712,9 +4487,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Check for a canvas-like surface; do not identify solely from the /50 stamp."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -4756,10 +4529,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Orange treatment.",
-        "Watch for a spectrum under angled light; verify the release and box format before ruling out Holo Foil."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -4805,10 +4575,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Orange treatment.",
-        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -4854,9 +4621,7 @@
       "pattern": "Diamante Foil",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Orange treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -4898,9 +4663,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Look for a wood-grain treatment; confirm the serial stamp."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -4942,10 +4705,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Black treatment.",
-        "Watch for a spectrum under angled light; verify the release and box format before ruling out Holo Foil."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -4991,10 +4751,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Black treatment.",
-        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -5040,9 +4797,7 @@
       "pattern": "Diamante Foil",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Black treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -5084,10 +4839,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Red treatment.",
-        "Watch for a spectrum under angled light; verify the release and box format before ruling out Holo Foil."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -5133,10 +4885,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Red treatment.",
-        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -5182,9 +4931,7 @@
       "pattern": "Diamante Foil",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Red treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -5226,9 +4973,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Look for the one-of-one stamp; compare the foil against other 1/1 designs."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -5270,10 +5015,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Platinum treatment.",
-        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -5306,9 +5048,7 @@
       "pattern": null,
       "kind": "variation",
       "aliases": [],
-      "cues": [
-        "Look for an edge-to-edge photograph without the usual player graphics and border."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -5351,9 +5091,7 @@
       "aliases": [
         "Team Color Logo Border"
       ],
-      "cues": [
-        "Compare the frame color with the team colors, not just the uniform."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -5396,9 +5134,7 @@
       "aliases": [
         "Golden Mirror Image Variation"
       ],
-      "cues": [
-        "Check the back for gold foil and compare the photography with the base."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -5448,9 +5184,7 @@
       "pattern": "Eggs",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Check for the Eggs motif and confirm against the set checklist."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -5490,9 +5224,7 @@
       "pattern": "Rabbits",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Check for the Rabbits motif and confirm against the set checklist."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -5532,9 +5264,7 @@
       "pattern": "Flowers",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Check for the Flowers motif and confirm against the set checklist."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -5574,9 +5304,7 @@
       "pattern": "Umbrellas",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Check for the Umbrellas motif and confirm against the set checklist."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -5616,9 +5344,7 @@
       "pattern": "Watering Cans",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Check for the Watering Cans motif and confirm against the set checklist."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -5658,9 +5384,7 @@
       "pattern": "Birds",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Check for the Birds motif and confirm against the set checklist."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2024,
@@ -5700,9 +5424,7 @@
       "pattern": "Spring Training",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Check for the Spring Training motif and confirm against the set checklist."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -5750,9 +5472,7 @@
       "aliases": [
         "Spring Training Green"
       ],
-      "cues": [
-        "Green treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -5800,9 +5520,7 @@
       "aliases": [
         "Spring Training Gold"
       ],
-      "cues": [
-        "Gold treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -5850,9 +5568,7 @@
       "aliases": [
         "Spring Training Orange"
       ],
-      "cues": [
-        "Orange treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -5900,9 +5616,7 @@
       "aliases": [
         "Spring Training Red"
       ],
-      "cues": [
-        "Red treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -5950,9 +5664,7 @@
       "aliases": [
         "Spring Training Black"
       ],
-      "cues": [
-        "Black treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -5996,9 +5708,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Confirm the 2025 Holiday Egg Tin issue before assigning a specific holiday motif."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -6029,9 +5739,7 @@
       "pattern": "Tinsel",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Purple treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -6060,9 +5768,7 @@
       "pattern": "Tinsel",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Yellow treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -6091,10 +5797,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Yellow treatment.",
-        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -6127,10 +5830,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Yellow treatment.",
-        "Watch for a spectrum under angled light; verify the release and box format before ruling out Holo Foil."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -6165,9 +5865,7 @@
       "aliases": [
         "Cherry Blossom Foil"
       ],
-      "cues": [
-        "Check for the Cherry Blossom motif and confirm against the set checklist."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -6198,9 +5896,7 @@
       "pattern": "Diamante Foil",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Green treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -6231,9 +5927,7 @@
       "pattern": "75 Years of Topps",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Check for the 75 Years of Topps motif and confirm against the set checklist."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -6264,9 +5958,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Black treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -6297,9 +5989,7 @@
       "pattern": "Canadian Independence Day",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Check for the Canadian Independence Day motif and confirm against the set checklist."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -6330,10 +6020,7 @@
       "aliases": [
         "Sandglitter Gold"
       ],
-      "cues": [
-        "Gold treatment.",
-        "Look for fine glitter rather than a continuous rainbow reflection."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -6366,10 +6053,7 @@
       "aliases": [
         "Sandglitter Orange"
       ],
-      "cues": [
-        "Orange treatment.",
-        "Look for fine glitter rather than a continuous rainbow reflection."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -6402,10 +6086,7 @@
       "aliases": [
         "Sandglitter Black"
       ],
-      "cues": [
-        "Black treatment.",
-        "Look for fine glitter rather than a continuous rainbow reflection."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -6438,10 +6119,7 @@
       "aliases": [
         "Sandglitter Red"
       ],
-      "cues": [
-        "Red treatment.",
-        "Look for fine glitter rather than a continuous rainbow reflection."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -6472,10 +6150,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Rose Gold treatment.",
-        "Distinguish retail Holo Foil from the hobby Rainbow Foil of the same color in 2025–26 Series 1."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -6510,9 +6185,7 @@
       "aliases": [
         "Spring Training Rose Gold"
       ],
-      "cues": [
-        "Rose Gold treatment."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -6545,9 +6218,7 @@
       "pattern": null,
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Verify the Celebration box checklist; do not assume this belongs to the standalone Opening Day line."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -6576,10 +6247,7 @@
       "pattern": "Confetti",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Pink treatment.",
-        "Scattered confetti marks distinguish the field."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -6608,10 +6276,7 @@
       "pattern": "Confetti",
       "kind": "parallel",
       "aliases": [],
-      "cues": [
-        "Lime Green treatment.",
-        "Scattered confetti marks distinguish the field."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -6640,9 +6305,7 @@
       "pattern": null,
       "kind": "variation",
       "aliases": [],
-      "cues": [
-        "Check the jersey number; numbering depends on the player."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2025,
@@ -6683,9 +6346,7 @@
       "pattern": null,
       "kind": "variation",
       "aliases": [],
-      "cues": [
-        "A rookie appears in the 1952-inspired layout."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,
@@ -6717,9 +6378,7 @@
       "pattern": null,
       "kind": "base",
       "aliases": [],
-      "cues": [
-        "Use the standard photograph and layout as a control; gloss alone does not establish a parallel."
-      ],
+      "cues": [],
       "releases": [
         {
           "year": 2026,

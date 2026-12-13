@@ -4,7 +4,7 @@
   "type": "object",
   "properties": {
     "schemaVersion": {
-      "const": "1.0.0"
+      "const": "1.1.0"
     },
     "asOf": {
       "type": "string",
@@ -150,7 +150,8 @@
             "$ref": "#/$defs/text"
           },
           "uniqueItems": true,
-          "minItems": 0
+          "minItems": 0,
+          "maxItems": 0
         },
         "releases": {
           "type": "array",
@@ -274,6 +275,9 @@
                 ]
               },
               "sectionUrl": {
+                "$ref": "#/$defs/url"
+              },
+              "previewUrl": {
                 "$ref": "#/$defs/url"
               }
             },
